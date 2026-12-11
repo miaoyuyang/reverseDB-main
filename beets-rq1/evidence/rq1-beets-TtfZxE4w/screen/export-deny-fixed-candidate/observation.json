@@ -1,0 +1,23 @@
+{
+  "albums": [
+    1
+  ],
+  "arm": "candidate",
+  "calls": 1,
+  "denials": 1,
+  "full_state_equal": true,
+  "outcome": {
+    "chain": [
+      {
+        "message": "access to items.acoustid_fingerprint is prohibited",
+        "sqlite_code": 23,
+        "type": "DatabaseError"
+      }
+    ],
+    "kind": "exception",
+    "message": "access to items.acoustid_fingerprint is prohibited",
+    "type": "DatabaseError"
+  },
+  "output_bytes": 0,
+  "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

@@ -1,0 +1,29 @@
+{
+  "catalog": "../data/live-catalog.json",
+  "context_labels": {
+    "project": "replace-with-project-id",
+    "workload": "replace-with-workload-id",
+    "deployment": "replace-with-deployment-id",
+    "batch": "replace-with-new-batch-id"
+  },
+  "blocks": {
+    "warmup": 2,
+    "selection": 8,
+    "assessment": 8
+  },
+  "environment": {},
+  "commands": {
+    "original": {
+      "cwd": ".",
+      "prepare": ["python3", "PATH_TO_FIXTURE_RESET_SCRIPT", "original"],
+      "run": ["python3", "PATH_TO_RUN_SCRIPT", "original"],
+      "observe": ["python3", "PATH_TO_FULL_STATE_OBSERVER", "original"]
+    },
+    "replace-with-candidate-id": {
+      "cwd": ".",
+      "prepare": ["python3", "PATH_TO_FIXTURE_RESET_SCRIPT", "candidate"],
+      "run": ["python3", "PATH_TO_RUN_SCRIPT", "candidate"],
+      "observe": ["python3", "PATH_TO_FULL_STATE_OBSERVER", "candidate"]
+    }
+  }
+}

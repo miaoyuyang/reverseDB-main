@@ -1,0 +1,23 @@
+{
+  "albums": [
+    1
+  ],
+  "arm": "original",
+  "calls": 1,
+  "denials": 1,
+  "full_state_equal": true,
+  "outcome": {
+    "chain": [
+      {
+        "message": "access to item_attributes.id is prohibited",
+        "sqlite_code": 23,
+        "type": "DatabaseError"
+      }
+    ],
+    "kind": "exception",
+    "message": "access to item_attributes.id is prohibited",
+    "type": "DatabaseError"
+  },
+  "output_bytes": null,
+  "output_sha256": null
+}

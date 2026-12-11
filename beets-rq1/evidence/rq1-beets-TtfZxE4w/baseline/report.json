@@ -1,0 +1,34 @@
+{
+  "checks": [
+    "pinned source",
+    "full fixture",
+    "complete default and flexible fields",
+    "stable original output",
+    "complete database unchanged",
+    "all media retained"
+  ],
+  "limitation": "No candidate, semantic admission, or performance result",
+  "optimized": false,
+  "outputs": [
+    {
+      "bytes": 305425,
+      "path": "evidence/rq1-beets-TtfZxE4w/baseline/original-1.json",
+      "sha256": "c22c90958f984198f17a35d174be3b3b32d1ae7608de710a729272b98b1c78d2"
+    },
+    {
+      "bytes": 305425,
+      "path": "evidence/rq1-beets-TtfZxE4w/baseline/original-2.json",
+      "sha256": "c22c90958f984198f17a35d174be3b3b32d1ae7608de710a729272b98b1c78d2"
+    }
+  ],
+  "scope": "fresh original beets export baseline",
+  "size": 100,
+  "source": {
+    "archive_sha256": "08ce39b6a2c4c4130901add5e50c81eaffb351c4cdc1482c674c3a543d4d2f9f",
+    "archive_url": "https://github.com/beetbox/beets/archive/e978874d198311c51e54beb7f3df060035a10153.zip",
+    "commit": "e978874d198311c51e54beb7f3df060035a10153",
+    "method": "reviewed_local_zip",
+    "verified_files": 582
+  },
+  "status": "passed"
+}

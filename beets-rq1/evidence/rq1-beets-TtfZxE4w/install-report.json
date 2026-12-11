@@ -1,0 +1,1235 @@
+{
+  "version": "1",
+  "pip_version": "24.0",
+  "install": [
+    {
+      "download_info": {
+        "url": "file:///home/ymy/reverseDB-main/beets-rq1/scripts/beets",
+        "dir_info": {
+          "editable": true
+        }
+      },
+      "is_direct": true,
+      "is_yanked": false,
+      "requested": true,
+      "metadata": {
+        "metadata_version": "2.5",
+        "name": "beets",
+        "version": "2.14.1",
+        "summary": "music tagger and library organizer",
+        "description": ".. image:: https://img.shields.io/pypi/v/beets.svg\n    :target: https://pypi.python.org/pypi/beets\n\n.. image:: https://img.shields.io/codecov/c/github/beetbox/beets.svg\n    :target: https://app.codecov.io/github/beetbox/beets\n\n.. image:: https://img.shields.io/github/actions/workflow/status/beetbox/beets/ci.yaml\n    :target: https://github.com/beetbox/beets/actions\n\n.. image:: https://repology.org/badge/tiny-repos/beets.svg\n    :target: https://repology.org/project/beets/versions\n\nbeets\n=====\n\nBeets is the media library management system for obsessive music geeks.\n\nThe purpose of beets is to get your music collection right once and for all. It\ncatalogs your collection, automatically improving its metadata as it goes. It\nthen provides a suite of tools for manipulating and accessing your music.\n\nHere's an example of beets' brainy tag corrector doing its thing:\n\n::\n\n    $ beet import ~/music/ladytron\n    Tagging:\n        Ladytron - Witching Hour\n    (Similarity: 98.4%)\n     * Last One Standing      -> The Last One Standing\n     * Beauty                 -> Beauty*2\n     * White Light Generation -> Whitelightgenerator\n     * All the Way            -> All the Way...\n\nBecause beets is designed as a library, it can do almost anything you can\nimagine for your music collection. Via plugins_, beets becomes a panacea:\n\n- Fetch or calculate all the metadata you could possibly need: `album art`_,\n  lyrics_, genres_, tempos_, ReplayGain_ levels, or `acoustic fingerprints`_.\n- Get metadata from MusicBrainz_, Discogs_, and Beatport_. Or guess metadata\n  using songs' filenames or their acoustic fingerprints.\n- `Transcode audio`_ to any format you like.\n- Check your library for `duplicate tracks and albums`_ or for `albums that are\n  missing tracks`_.\n- Clean up crufty tags left behind by other, less-awesome tools.\n- Embed and extract album art from files' metadata.\n- Browse your music library graphically through a Web browser and play it in any\n  browser that supports `HTML5 Audio`_.\n- Analyze music files' metadata from the command line.\n- Listen to your library with a music player that speaks the MPD_ protocol and\n  works with a staggering variety of interfaces.\n\nIf beets doesn't do what you want yet, `writing your own plugin`_ is shockingly\nsimple if you know a little Python.\n\n.. _acoustic fingerprints: https://beets.readthedocs.org/page/plugins/chroma.html\n\n.. _album art: https://beets.readthedocs.org/page/plugins/fetchart.html\n\n.. _albums that are missing tracks: https://beets.readthedocs.org/page/plugins/missing.html\n\n.. _beatport: https://www.beatport.com\n\n.. _discogs: https://www.discogs.com/\n\n.. _duplicate tracks and albums: https://beets.readthedocs.org/page/plugins/duplicates.html\n\n.. _genres: https://beets.readthedocs.org/page/plugins/lastgenre.html\n\n.. _html5 audio: https://html.spec.whatwg.org/multipage/media.html#the-audio-element\n\n.. _lyrics: https://beets.readthedocs.org/page/plugins/lyrics.html\n\n.. _mpd: https://www.musicpd.org/\n\n.. _musicbrainz: https://musicbrainz.org/\n\n.. _musicbrainz music collection: https://musicbrainz.org/doc/Collections/\n\n.. _plugins: https://beets.readthedocs.org/page/plugins/\n\n.. _replaygain: https://beets.readthedocs.org/page/plugins/replaygain.html\n\n.. _tempos: https://beets.readthedocs.org/page/plugins/acousticbrainz.html\n\n.. _transcode audio: https://beets.readthedocs.org/page/plugins/convert.html\n\n.. _writing your own plugin: https://beets.readthedocs.org/page/dev/plugins/index.html\n\nInstall\n-------\n\nYou can install beets by typing ``pip install beets`` or directly from Github\n(see details here_). Beets has also been packaged in the `software\nrepositories`_ of several distributions. Check out the `Getting Started`_ guide\nfor more information.\n\n.. _getting started: https://beets.readthedocs.org/page/guides/main.html\n\n.. _here: https://beets.readthedocs.io/en/latest/faq.html#run-the-latest-source-version-of-beets\n\n.. _software repositories: https://repology.org/project/beets/versions\n\nContribute\n----------\n\nThank you for considering contributing to ``beets``! Whether you're a programmer\nor not, you should be able to find all the info you need at CONTRIBUTING.rst_.\n\n.. _contributing.rst: https://github.com/beetbox/beets/blob/master/CONTRIBUTING.rst\n\nRead More\n---------\n\nLearn more about beets at `its Web site`_. Follow `@b33ts`_ on Mastodon for news\nand updates.\n\n.. _@b33ts: https://fosstodon.org/@beets\n\n.. _its web site: https://beets.io/\n\nContact\n-------\n\n- Encountered a bug you'd like to report? Check out our `issue tracker`_!\n\n  - If your issue hasn't already been reported, please `open a new ticket`_ and\n    we'll be in touch with you shortly.\n  - If you'd like to vote on a feature/bug, simply give a :+1: on issues you'd\n    like to see prioritized over others.\n  - Need help/support, would like to start a discussion, have an idea for a new\n    feature, or would just like to introduce yourself to the team? Check out\n    `GitHub Discussions`_!\n\n.. _github discussions: https://github.com/beetbox/beets/discussions\n\n.. _issue tracker: https://github.com/beetbox/beets/issues\n\n.. _open a new ticket: https://github.com/beetbox/beets/issues/new/choose\n\nAuthors\n-------\n\nBeets is by `Adrian Sampson`_ with a supporting cast of thousands.\n\n.. _adrian sampson: https://www.cs.cornell.edu/~asampson/\n",
+        "description_content_type": "text/x-rst",
+        "author_email": "Adrian Sampson <adrian@radbox.org>",
+        "maintainer": "Serene-Arc",
+        "license": "MIT",
+        "classifier": [
+          "Environment :: Console",
+          "Environment :: Web Environment",
+          "License :: OSI Approved :: MIT License",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: 3.15",
+          "Programming Language :: Python :: Implementation :: CPython",
+          "Topic :: Multimedia :: Sound/Audio",
+          "Topic :: Multimedia :: Sound/Audio :: Players :: MP3"
+        ],
+        "requires_dist": [
+          "colorama; sys_platform == 'win32'",
+          "confuse>=2.3.0",
+          "jellyfish",
+          "lap>=0.5.12",
+          "mediafile>=0.17.0",
+          "numpy>=2.0.2; python_version < '3.13'",
+          "numpy>=2.3.5; python_version >= '3.13'",
+          "packaging>=24.0",
+          "platformdirs>=3.5.0",
+          "pyyaml",
+          "requests-ratelimiter>=0.7.0",
+          "requests>=2.32.5",
+          "typing-extensions",
+          "unidecode>=1.3.6",
+          "requests; extra == 'absubmit'",
+          "flask; extra == 'aura'",
+          "flask-cors; extra == 'aura'",
+          "pillow; extra == 'aura'",
+          "librosa>=0.11; extra == 'autobpm'",
+          "numba>=0.65.1; extra == 'autobpm'",
+          "resampy>=0.4.3; extra == 'autobpm'",
+          "requests-oauthlib>=0.6.1; extra == 'beatport'",
+          "gstreamer-bundle>=1.28.0; (sys_platform == 'win32' and python_version < '3.15') and extra == 'bpd'",
+          "pygobject; (sys_platform != 'win32') and extra == 'bpd'",
+          "pyacoustid<2,>=1.3.1; extra == 'chroma'",
+          "python3-discogs-client>=2.10; extra == 'discogs'",
+          "pillow; extra == 'embedart'",
+          "requests; extra == 'embyupdate'",
+          "beautifulsoup4; extra == 'fetchart'",
+          "langdetect; extra == 'fetchart'",
+          "pillow; extra == 'fetchart'",
+          "requests; extra == 'fetchart'",
+          "py7zr; extra == 'import'",
+          "rarfile; extra == 'import'",
+          "requests; extra == 'kodiupdate'",
+          "pylast; extra == 'lastgenre'",
+          "pylast; extra == 'lastimport'",
+          "beautifulsoup4; extra == 'lyrics'",
+          "langdetect; extra == 'lyrics'",
+          "requests; extra == 'lyrics'",
+          "dbus-python; (sys_platform != 'win32') and extra == 'metasync'",
+          "python-mpd2>=0.4.2; extra == 'mpdstats'",
+          "requests; extra == 'plexupdate'",
+          "reflink; extra == 'reflink'",
+          "gstreamer-bundle>=1.28.0; (sys_platform == 'win32' and python_version < '3.15') and extra == 'replaygain'",
+          "pygobject; (sys_platform != 'win32') and extra == 'replaygain'",
+          "mutagen>=1.33; extra == 'scrub'",
+          "soco; extra == 'sonosupdate'",
+          "pillow; extra == 'thumbnails'",
+          "requests-oauthlib>=0.6.1; extra == 'tidal'",
+          "titlecase; extra == 'titlecase'",
+          "flask; extra == 'web'",
+          "flask-cors; extra == 'web'"
+        ],
+        "requires_python": "<3.16,>=3.11",
+        "project_url": [
+          "Homepage, https://beets.io/",
+          "Repository, https://github.com/beetbox/beets",
+          "Documentation, https://beets.readthedocs.io/en/stable/",
+          "Changelog, https://github.com/beetbox/beets/blob/master/docs/changelog.rst",
+          "Bug Tracker, https://github.com/beetbox/beets/issues"
+        ],
+        "provides_extra": [
+          "absubmit",
+          "aura",
+          "autobpm",
+          "beatport",
+          "bpd",
+          "chroma",
+          "discogs",
+          "embedart",
+          "embyupdate",
+          "fetchart",
+          "import",
+          "kodiupdate",
+          "lastgenre",
+          "lastimport",
+          "lyrics",
+          "metasync",
+          "mpdstats",
+          "plexupdate",
+          "reflink",
+          "replaygain",
+          "scrub",
+          "sonosupdate",
+          "thumbnails",
+          "tidal",
+          "titlecase",
+          "web"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/fe/d6/ceef2352759a3bebb81117bd7b4a495c1765d6f2c76e3d48ac74a21b673d/confuse-2.3.1-py3-none-any.whl",
+        "archive_info": {
+          "hash": "sha256=ad1372537f880de14a27c44b7ddace00f33fe435a2ee9c18693a34dedba86afe",
+          "hashes": {
+            "sha256": "ad1372537f880de14a27c44b7ddace00f33fe435a2ee9c18693a34dedba86afe"
+          }
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "confuse",
+        "version": "2.3.1",
+        "summary": "Painless YAML config files",
+        "description": "Confuse: painless YAML config files\n===================================\n\n.. image:: https://github.com/beetbox/confuse/actions/workflows/main.yml/badge.svg\n    :target: https://github.com/beetbox/confuse/actions\n\n.. image:: https://img.shields.io/pypi/v/confuse.svg\n    :target: https://pypi.org/project/confuse/\n\n**Confuse** is a configuration library for Python that uses YAML_. It takes care\nof defaults, overrides, type checking, command-line integration, environment\nvariable support, human-readable errors, and standard OS-specific locations.\n\nWhat It Does\n------------\n\nHere's what Confuse brings to the table:\n\n- An **utterly sensible API** resembling dictionary-and-list structures but\n  providing **transparent validation** without lots of boilerplate code. Type\n  ``config['num_goats'].get(int)`` to get the configured number of goats and\n  ensure that it's an integer.\n- Combine configuration data from **multiple sources**. Using *layering*,\n  Confuse allows user-specific configuration to seamlessly override system-wide\n  configuration, which in turn overrides built-in defaults. An in-package\n  ``config_default.yaml`` can be used to provide bottom-layer defaults using the\n  same syntax that users will see. A runtime overlay allows the program to\n  programmatically override and add configuration values.\n- Look for configuration files in **platform-specific paths**. Like\n  ``$XDG_CONFIG_HOME`` or ``~/.config`` on Unix; \"Application Support\" on macOS;\n  ``%APPDATA%`` on Windows. Your program gets its own directory, which you can\n  use to store additional data. You can transparently create this directory on\n  demand if, for example, you need to initialize the configuration file on first\n  run. And an environment variable can be used to override the directory's\n  location.\n- Integration with **command-line arguments** via argparse_ or optparse_ from\n  the standard library. Use argparse's declarative API to allow command-line\n  options to override configured defaults.\n- Include configuration values from **environment variables**. Values undergo\n  automatic type conversion, and nested dicts and lists are supported.\n\nInstallation\n------------\n\nConfuse is available on `PyPI <https://pypi.org/project/confuse/>`_ and can be\ninstalled using ``pip``:\n\n.. code-block:: sh\n\n    pip install confuse\n\nUsing Confuse\n-------------\n\n`Confuse's documentation`_ describes its API in detail.\n\nCredits\n-------\n\nConfuse was made to power beets_. Like beets, it is available under the `MIT\nlicense`_.\n\n.. _argparse: https://docs.python.org/dev/library/argparse.html\n\n.. _beets: https://github.com/beetbox/beets\n\n.. _configparser: https://docs.python.org/library/configparser.html\n\n.. _confuse's documentation: https://confuse.readthedocs.io/en/latest/usage.html\n\n.. _logging: https://docs.python.org/library/logging.html\n\n.. _mit license: https://opensource.org/license/mit\n\n.. _optparse: https://docs.python.org/dev/library/optparse.html\n\n.. _yaml: https://yaml.org/\n\n",
+        "description_content_type": "text/x-rst",
+        "author": "Adrian Sampson",
+        "author_email": "adrian@radbox.org",
+        "classifier": [
+          "Intended Audience :: Developers",
+          "License :: OSI Approved :: MIT License",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14"
+        ],
+        "requires_dist": [
+          "pyyaml",
+          "sphinx (>=7.4.7) ; extra == \"docs\"",
+          "sphinx-rtd-theme (>=3.0.2) ; extra == \"docs\"",
+          "typing_extensions (>=4.4) ; python_version < \"3.13\""
+        ],
+        "requires_python": ">=3.10",
+        "project_url": [
+          "Bug Tracker, https://github.com/beetbox/confuse/issues",
+          "Homepage, https://github.com/beetbox/confuse",
+          "Repository, https://github.com/beetbox/confuse"
+        ],
+        "provides_extra": [
+          "docs"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/74/35/437ba66f97c84df774bcb99c6786625504f92eaba87ada6eaadbe0320555/lap-0.5.14-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+        "archive_info": {
+          "hash": "sha256=e6be7a1e5444ab61e5bbc2f2ab9aef0b89c34599f254a343514fe3f95d3f2326",
+          "hashes": {
+            "sha256": "e6be7a1e5444ab61e5bbc2f2ab9aef0b89c34599f254a343514fe3f95d3f2326"
+          }
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "lap",
+        "version": "0.5.14",
+        "dynamic": [
+          "author",
+          "classifier",
+          "description",
+          "description-content-type",
+          "home-page",
+          "keywords",
+          "license",
+          "license-file",
+          "requires-dist",
+          "requires-python",
+          "summary"
+        ],
+        "summary": "Linear Assignment Problem solver (LAPJV/LAPMOD).",
+        "description": "[![Test Simple](https://github.com/gatagat/lap/actions/workflows/test_simple.yaml/badge.svg)](https://github.com/gatagat/lap/actions/workflows/test_simple.yaml)\n[![Test Full](https://github.com/gatagat/lap/actions/workflows/test_full.yaml/badge.svg)](https://github.com/gatagat/lap/actions/workflows/test_full.yaml)\n[![Benchmark](https://github.com/gatagat/lap/actions/workflows/benchmark.yaml/badge.svg)](https://github.com/gatagat/lap/actions/workflows/benchmark.yaml)\n[![Test PyPI Build](https://github.com/gatagat/lap/actions/workflows/prepublish.yaml/badge.svg)](https://github.com/gatagat/lap/actions/workflows/prepublish.yaml)\n[![Publish to PyPI](https://github.com/gatagat/lap/actions/workflows/publish.yaml/badge.svg)](https://github.com/gatagat/lap/actions/workflows/publish.yaml)\n\n# lap: Linear Assignment Problem Solver\n\n[`lap`](https://github.com/gatagat/lap) is a [linear assignment\nproblem](https://en.wikipedia.org/wiki/Assignment_problem) solver using\nJonker-Volgenant algorithm for dense LAPJV¹ or sparse LAPMOD² matrices. Both\nalgorithms are implemented from scratch based solely on the papers¹˒² and the\npublic domain Pascal implementation provided by A. Volgenant³. The LAPMOD\nimplementation seems to be faster than the LAPJV implementation for matrices\nwith a side of more than ~5000 and with less than 50% finite coefficients.\n\n<sup>¹ R. Jonker and A. Volgenant, \"A Shortest Augmenting Path Algorithm for\nDense and Sparse Linear Assignment Problems\", Computing 38, 325-340 (1987)\n</sup><br> <sup>² A. Volgenant, \"Linear and Semi-Assignment Problems: A Core\nOriented Approach\", Computer Ops Res. 23, 917-932 (1996) </sup><br> <sup>³\nhttp://www.assignmentproblems.com/LAPJV.htm |\n[[archive.org](https://web.archive.org/web/20220221010749/http://www.assignmentproblems.com/LAPJV.htm)]\n</sup><br>\n\n## 💽 Installation\n\n### Install from [PyPI](https://pypi.org/project/lap/):\n\n[![PyPI version](https://badge.fury.io/py/lap.svg)](https://badge.fury.io/py/lap)\n[![Downloads](https://static.pepy.tech/badge/lap)](https://pepy.tech/project/lap)\n[![Downloads](https://static.pepy.tech/badge/lap/month)](https://pepy.tech/project/lap)\n\n```\npip install lap\n```\n\n| [**PyPI Wheels**](https://pypi.org/project/lap/#files) 🛞 | **Windows** ✅ | **Linux** ✅ | **macOS** ✅ |\n|:---:|:---:|:---:|:---:|\n| Python 3.7 | AMD64 | x86_64/aarch64 | x86_64 |\n| Python 3.8 | AMD64 | x86_64/aarch64 | x86_64/arm64 |\n| Python 3.9-3.14 ¹ | AMD64/ARM64 ² | x86_64/aarch64 | x86_64/arm64 |\n\n<sup>¹ v0.5.13 supports both numpy 1.x and 2.x for Python 3.8-3.14. 🆕 </sup><br>\n<sup>² Windows ARM64 is experimental.</sup><br>\n\n<details><summary>Other options</summary>\n\n### Install from GitHub repo (requires C++ compiler):\n\n```\npip install git+https://github.com/gatagat/lap.git\n```\n\n### Build and install (requires C++ compiler):\n\n```\ngit clone https://github.com/gatagat/lap.git\ncd lap\npip install \"setuptools>=67.8.0\"\npip install wheel build\npython -m build --wheel\ncd dist\n```\n\n</details>\n\n## 🧪 Usage\n\n```\nimport lap\nimport numpy as np\nprint(lap.lapjv(np.random.rand(4, 5), extend_cost=True))\n```\n\n<details><summary>More details</summary>\n\n### `cost, x, y = lap.lapjv(C)`\n\nThe function `lapjv(C)` returns the assignment cost `cost` and two arrays `x`\nand `y`. If cost matrix `C` has shape NxM, then `x` is a size-N array\nspecifying to which column each row is assigned, and `y` is a size-M array\nspecifying to which row each column is assigned. For example, an output of `x =\n[1, 0]` indicates that row 0 is assigned to column 1 and row 1 is assigned to\ncolumn 0. Similarly, an output of `x = [2, 1, 0]` indicates that row 0 is\nassigned to column 2, row 1 is assigned to column 1, and row 2 is assigned to\ncolumn 0.\n\nNote that this function *does not* return the assignment matrix (as done by\nscipy's\n[`linear_sum_assignment`](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.linear_sum_assignment.html)\nand lapsolver's [`solve dense`](https://github.com/cheind/py-lapsolver)). The\nassignment matrix can be constructed from `x` as follows: ``` A = np.zeros((N,\nM)) for i in range(N): A[i, x[i]] = 1 ```\n\nEquivalently, we could construct the assignment matrix from `y`:\n```\nA = np.zeros((N, M))\nfor j in range(M):\n    A[y[j], j] = 1\n```\n\nFinally, note that the outputs are redundant: we can construct `x` from `y`,\nand vise versa:\n```\nx = [np.where(y == i)[0][0] for i in range(N)]\ny = [np.where(x == j)[0][0] for j in range(M)]\n```\n\n</details>\n\n# License\n\nReleased under the 2-clause BSD license, see [LICENSE](./LICENSE).\n\nCopyright (C) 2012-2025, Tomas Kazmar\n\nContributors (in alphabetic order):\n- Benjamin Eysenbach\n- Léo Duret\n- Pieter Lenaerts\n- Raphael Reme\n- Ratha Siv\n- Robert Wen\n- Steven\n- Tom White\n- Tomas Kazmar\n- Wok\n",
+        "description_content_type": "text/markdown",
+        "keywords": [
+          "Linear Assignment",
+          "LAPJV",
+          "LAPMOD",
+          "lap",
+          "lapx"
+        ],
+        "home_page": "https://github.com/gatagat/lap",
+        "author": "gatagat, rathaROG, and co.",
+        "license": "BSD-2-Clause",
+        "classifier": [
+          "Development Status :: 4 - Beta",
+          "Environment :: Console",
+          "Intended Audience :: Developers",
+          "Intended Audience :: Education",
+          "Intended Audience :: Science/Research",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.7",
+          "Programming Language :: Python :: 3.8",
+          "Programming Language :: Python :: 3.9",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: 3.15",
+          "Topic :: Education",
+          "Topic :: Education :: Testing",
+          "Topic :: Scientific/Engineering",
+          "Topic :: Scientific/Engineering :: Mathematics",
+          "Topic :: Software Development",
+          "Topic :: Scientific/Engineering",
+          "Topic :: Scientific/Engineering :: Artificial Intelligence",
+          "Topic :: Scientific/Engineering :: Image Recognition",
+          "Operating System :: Microsoft :: Windows",
+          "Operating System :: POSIX",
+          "Operating System :: Unix",
+          "Operating System :: MacOS"
+        ],
+        "requires_dist": [
+          "numpy>=1.21.6"
+        ],
+        "requires_python": ">=3.7"
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/00/58/c4389f744b64fa81c5380cf2b0bed7e67b5789443860e5d51d31206b8e9d/mediafile-0.17.0-py3-none-any.whl",
+        "archive_info": {
+          "hash": "sha256=1bba387527d474f4d93a1c4033ecaff4700e9e311cfac334b9232e409a222a59",
+          "hashes": {
+            "sha256": "1bba387527d474f4d93a1c4033ecaff4700e9e311cfac334b9232e409a222a59"
+          }
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "mediafile",
+        "version": "0.17.0",
+        "summary": "A simple, cross-format library for reading and writing media file metadata.",
+        "description": "MediaFile: read and write audio files' tags in Python\n=====================================================\n\n.. image:: https://github.com/beetbox/mediafile/actions/workflows/main.yml/badge.svg?branch=master\n    :target: https://github.com/beetbox/mediafile/actions\n\n.. image:: https://img.shields.io/pypi/v/mediafile.svg\n    :target: https://pypi.python.org/pypi/mediafile\n\nMediaFile is a simple interface to the metadata tags for many audio file\nformats. It wraps Mutagen_, a high-quality library for low-level tag\nmanipulation, with a high-level, format-independent interface for a common set\nof tags.\n\n.. _mutagen: https://github.com/quodlibet/mutagen\n\nSynopsis\n--------\n\nMediaFile is available `on PyPI`_. Install it by typing ``pip install\nmediafile``. It works on Python 3.10 or later. Then:\n\n.. code-block:: python\n\n    from mediafile import MediaFile\n\n    f = MediaFile(\"Lucy.mp3\")\n    f.title\n    \"Lucy in the Sky with Diamonds\"\n    f.artist = \"The Beatles\"\n    f.save()\n\nMediaFile also exposes plural fields for repeated metadata values, such as\n``artists``, ``albumartists``, ``lyricists``, ``composers``, ``arrangers``, and\n``remixers``.\n\n.. _on pypi: https://pypi.python.org/pypi/mediafile\n\nDocumentation\n-------------\n\nSee the `full documentation`_.\n\n.. _full documentation: https://mediafile.readthedocs.io/\n\nAuthors\n-------\n\nMediaFile is part of the beets_ project. It was originally written by `Adrian\nSampson`_ and is now developed by the beets community. The license is MIT.\n\n.. _adrian sampson: https://github.com/sampsyo\n\n.. _beets: https://github.com/beetbox/beets\n\n.. _mit: https://www.opensource.org/licenses/mit-license.php\n\n",
+        "description_content_type": "text/x-rst",
+        "author": "Adrian Sampson",
+        "author_email": "adrian@radbox.org",
+        "classifier": [
+          "Topic :: Multimedia :: Sound/Audio",
+          "Environment :: Web Environment",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: Implementation :: PyPy"
+        ],
+        "requires_dist": [
+          "filetype (>=1.2.0)",
+          "mutagen (>=1.46)",
+          "sphinx (>=7.4.7) ; extra == \"docs\""
+        ],
+        "requires_python": ">=3.10",
+        "project_url": [
+          "Bug Tracker, https://github.com/beetbox/mediafile/issues",
+          "Documentation, https://mediafile.readthedocs.io",
+          "Hopepage, https://mediafile.readthedocs.io",
+          "Repository, https://github.com/beetbox/mediafile"
+        ],
+        "provides_extra": [
+          "docs"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/99/61/522b973ba38987b22a4a71beaed2ea6ac9fd4f687baaa2bc9a45100625e0/numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "archive_info": {
+          "hash": "sha256=704d819265e5d1064d932968e9ee85fff2103ccc78c05b878c06943ba27b8507",
+          "hashes": {
+            "sha256": "704d819265e5d1064d932968e9ee85fff2103ccc78c05b878c06943ba27b8507"
+          }
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "numpy",
+        "version": "2.5.5",
+        "summary": "Fundamental package for array computing in Python",
+        "description": "<h1 align=\"center\">\n<img src=\"https://raw.githubusercontent.com/numpy/numpy/main/branding/logo/primary/numpylogo.svg\" width=\"300\">\n</h1><br>\n\n\n[![Powered by NumFOCUS](https://img.shields.io/badge/powered%20by-NumFOCUS-orange.svg?style=flat&colorA=E1523D&colorB=007D8A)](\nhttps://numfocus.org)\n[![PyPI Downloads](https://img.shields.io/pypi/dm/numpy.svg?label=PyPI%20downloads)](\nhttps://pypi.org/project/numpy/)\n[![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/numpy.svg?label=Conda%20downloads)](\nhttps://anaconda.org/conda-forge/numpy)\n[![Stack Overflow](https://img.shields.io/badge/stackoverflow-Ask%20questions-blue.svg)](\nhttps://stackoverflow.com/questions/tagged/numpy)\n[![Nature Paper](https://img.shields.io/badge/DOI-10.1038%2Fs41586--020--2649--2-blue)](\nhttps://doi.org/10.1038/s41586-020-2649-2)\n[![LFX Health Score](https://insights.linuxfoundation.org/api/badge/health-score?project=numpy)](https://insights.linuxfoundation.org/project/numpy)\n[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/numpy/numpy/badge)](https://securityscorecards.dev/viewer/?uri=github.com/numpy/numpy)\n[![Typing](https://img.shields.io/pypi/types/numpy)](https://pypi.org/project/numpy/)\n\n\nNumPy is the fundamental package for scientific computing with Python.\n\n- **Website:** https://numpy.org\n- **Documentation:** https://numpy.org/doc\n- **Mailing list:** https://mail.python.org/mailman/listinfo/numpy-discussion\n- **Source code:** https://github.com/numpy/numpy\n- **Contributing:** https://numpy.org/devdocs/dev/index.html\n- **Bug reports:** https://github.com/numpy/numpy/issues\n- **Report a security vulnerability:** https://github.com/numpy/numpy/security/policy (via Tidelift)\n\nIt provides:\n\n- a powerful N-dimensional array object\n- sophisticated (broadcasting) functions\n- tools for integrating C/C++ and Fortran code\n- useful linear algebra, Fourier transform, and random number capabilities\n\nTesting:\n\nNumPy requires `pytest` and `hypothesis`.  Tests can then be run after installation with:\n\n    python -c \"import numpy, sys; sys.exit(numpy.test() is False)\"\n\nCode of Conduct\n----------------------\n\nNumPy is a community-driven open source project developed by a diverse group of\n[contributors](https://numpy.org/teams/). The NumPy leadership has made a strong\ncommitment to creating an open, inclusive, and positive community. Please read the\n[NumPy Code of Conduct](https://numpy.org/code-of-conduct/) for guidance on how to interact\nwith others in a way that makes our community thrive.\n\nCall for Contributions\n----------------------\n\nThe NumPy project welcomes your expertise and enthusiasm!\n\nSmall improvements or fixes are always appreciated. If you are considering larger contributions\nto the source code, please contact us through the [mailing\nlist](https://mail.python.org/mailman/listinfo/numpy-discussion) first.\n\nWriting code isn’t the only way to contribute to NumPy. You can also:\n- review pull requests\n- help us stay on top of new and old issues\n- develop tutorials, presentations, and other educational materials\n- maintain and improve [our website](https://github.com/numpy/numpy.org)\n- develop graphic design for our brand assets and promotional materials\n- translate website content\n- help with outreach and onboard new contributors\n- write grant proposals and help with other fundraising efforts\n\nFor more information about the ways you can contribute to NumPy, visit [our website](https://numpy.org/contribute/). \nIf you’re unsure where to start or how your skills fit in, reach out! You can\nask on the mailing list or here, on GitHub, by opening a new issue or leaving a\ncomment on a relevant issue that is already open.\n\nOur preferred channels of communication are all public, but if you’d like to\nspeak to us in private first, contact our community coordinators at\nnumpy-team@googlegroups.com or on Slack (write numpy-team@googlegroups.com for\nan invitation).\n\nWe also have a biweekly community call, details of which are announced on the\nmailing list. You are very welcome to join.\n\nIf you are new to contributing to open source, [this\nguide](https://opensource.guide/how-to-contribute/) helps explain why, what,\nand how to successfully get involved.\n",
+        "description_content_type": "text/markdown",
+        "author": "Travis E. Oliphant et al.",
+        "maintainer_email": "NumPy Developers <numpy-discussion@python.org>",
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Science/Research",
+          "Intended Audience :: Developers",
+          "Programming Language :: C",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: 3.15",
+          "Programming Language :: Python :: 3 :: Only",
+          "Programming Language :: Python :: Implementation :: CPython",
+          "Topic :: Software Development",
+          "Topic :: Scientific/Engineering",
+          "Typing :: Typed",
+          "Operating System :: Microsoft :: Windows",
+          "Operating System :: POSIX",
+          "Operating System :: Unix",
+          "Operating System :: MacOS"
+        ],
+        "requires_python": ">=3.12",
+        "project_url": [
+          "homepage, https://numpy.org",
+          "documentation, https://numpy.org/doc/",
+          "source, https://github.com/numpy/numpy",
+          "download, https://pypi.org/project/numpy/#files",
+          "tracker, https://github.com/numpy/numpy/issues",
+          "release notes, https://numpy.org/doc/stable/release"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl",
+        "archive_info": {
+          "hash": "sha256=81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+          "hashes": {
+            "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2"
+          }
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.5",
+        "name": "packaging",
+        "version": "26.4",
+        "summary": "Core utilities for Python packages",
+        "description": "packaging\n=========\n\n.. start-intro\n\nReusable core utilities for various Python Packaging\n`interoperability specifications <https://packaging.python.org/specifications/>`_.\n\nThis library provides utilities that implement the interoperability\nspecifications which have clearly one correct behaviour (eg: :pep:`440`)\nor benefit greatly from having a single shared implementation (eg: :pep:`425`).\n\n.. end-intro\n\nThe ``packaging`` project includes the following: version handling, specifiers,\nmarkers, requirements, tags, metadata, lockfiles, utilities.\n\nDocumentation\n-------------\n\nThe `documentation`_ provides information and the API for the following:\n\n- Version Handling\n- Specifiers\n- Markers\n- Licenses\n- Requirements\n- Metadata\n- Tags\n- Lockfiles (pylock)\n- Direct URL helpers\n- Dependency groups\n- Errors\n- Utilities\n\nInstallation\n------------\n\nUse ``pip`` to install these utilities::\n\n    pip install packaging\n\nThe ``packaging`` library uses calendar-based versioning (``YY.N``).\n\nDiscussion\n----------\n\nIf you run into bugs, you can file them in our `issue tracker`_.\n\nYou can also ask questions or get involved in the `Packaging category`_ on\ndiscuss.python.org.\n\n.. _`documentation`: https://packaging.pypa.io/\n.. _`issue tracker`: https://github.com/pypa/packaging/issues\n.. _`Packaging category`: https://discuss.python.org/c/packaging/14\n\n\nCode of Conduct\n---------------\n\nEveryone interacting in the packaging project's codebases, issue trackers, chat\nrooms, and mailing lists is expected to follow the `PSF Code of Conduct`_.\n\n.. _PSF Code of Conduct: https://github.com/pypa/.github/blob/main/CODE_OF_CONDUCT.md\n\nContributing\n------------\n\nThe ``CONTRIBUTING.rst`` file outlines how to contribute to this project as\nwell as how to report a potential security issue. The documentation for this\nproject also covers information about `project development`_ and `security`_.\n\n.. _`project development`: https://packaging.pypa.io/en/latest/development/\n.. _`security`: https://packaging.pypa.io/en/latest/security/\n\nProject History\n---------------\n\nPlease review the ``CHANGELOG.rst`` file or the `Changelog documentation`_ for\nrecent changes and project history.\n\n.. _`Changelog documentation`: https://packaging.pypa.io/en/latest/changelog/\n\n",
+        "description_content_type": "text/x-rst",
+        "author_email": "Donald Stufft <donald@stufft.io>",
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Developers",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3 :: Only",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: 3.15",
+          "Programming Language :: Python :: Implementation :: CPython",
+          "Programming Language :: Python :: Implementation :: PyPy",
+          "Programming Language :: Python :: Free Threading :: 4 - Resilient",
+          "Typing :: Typed"
+        ],
+        "requires_python": ">=3.10",
+        "project_url": [
+          "Documentation, https://packaging.pypa.io/",
+          "Source, https://github.com/pypa/packaging"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/30/d1/e53f93d1c9aa896c5ac3519fe96f159a04b7f2c141ffe44c5791014ea0ac/platformdirs-4.14.10-py3-none-any.whl",
+        "archive_info": {
+          "hash": "sha256=07e98f10d92bf06a67da3ed7c0ddaf972b44d2325294e42e63bf7ac56eb98207",
+          "hashes": {
+            "sha256": "07e98f10d92bf06a67da3ed7c0ddaf972b44d2325294e42e63bf7ac56eb98207"
+          }
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.5",
+        "name": "platformdirs",
+        "version": "4.14.10",
+        "summary": "A small Python package for determining appropriate platform-specific dirs, e.g. a `user data dir`.",
+        "description": "# platformdirs\n\n[![PyPI version](https://badge.fury.io/py/platformdirs.svg)](https://badge.fury.io/py/platformdirs)\n[![Python versions](https://img.shields.io/pypi/pyversions/platformdirs.svg)](https://pypi.python.org/pypi/platformdirs/)\n[![CI](https://github.com/tox-dev/platformdirs/actions/workflows/check.yaml/badge.svg)](https://github.com/platformdirs/platformdirs/actions)\n[![Downloads](https://static.pepy.tech/badge/platformdirs/month)](https://pepy.tech/project/platformdirs)\n[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/tox-dev/platformdirs/badge)](https://scorecard.dev/viewer/?uri=github.com/tox-dev/platformdirs)\n[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/16249/badge)](https://www.bestpractices.dev/projects/16249)\n\nA Python package for determining platform-specific directories (e.g. user data, config, cache, logs). Handles the\ndifferences between macOS, Windows, Linux/Unix, Android, and iOS so you don't have to.\n\n## Quick start\n\n```python\nfrom platformdirs import PlatformDirs\n\ndirs = PlatformDirs(\"MyApp\", \"MyCompany\")\ndirs.user_data_dir  # ~/.local/share/MyApp (Linux)\ndirs.user_config_dir  # ~/.config/MyApp (Linux)\ndirs.user_cache_dir  # ~/.cache/MyApp (Linux)\ndirs.user_state_dir  # ~/.local/state/MyApp (Linux)\ndirs.user_log_dir  # ~/.local/state/MyApp/log (Linux)\ndirs.user_documents_dir  # ~/Documents\ndirs.user_downloads_dir  # ~/Downloads\ndirs.user_runtime_dir  # /run/user/<uid>/MyApp (Linux)\n```\n\nFor Path objects instead of strings:\n\n```python\nfrom platformdirs import PlatformDirs\n\ndirs = PlatformDirs(\"MyApp\", \"MyCompany\")\ndirs.user_data_path  # pathlib.Path('~/.local/share/MyApp')\ndirs.user_config_path  # pathlib.Path('~/.config/MyApp')\n```\n\nConvenience functions for quick access:\n\n```python\nfrom platformdirs import user_data_dir, user_config_path\n\nuser_data_dir(\"MyApp\", \"MyCompany\")  # returns str\nuser_config_path(\"MyApp\", \"MyCompany\")  # returns pathlib.Path\n```\n\n## Directory types\n\n**Application directories** — scoped to your app name and version:\n\n- **Data**: Persistent application data (`user_data_dir`, `site_data_dir`)\n- **Config**: Configuration files and settings (`user_config_dir`, `site_config_dir`)\n- **Preference**: User preferences, distinct from config on macOS (`user_preference_dir`)\n- **Cache**: Cached data that can be regenerated (`user_cache_dir`, `site_cache_dir`)\n- **State**: Non-essential runtime state like window positions (`user_state_dir`, `site_state_dir`)\n- **Logs**: Log files (`user_log_dir`, `site_log_dir`)\n- **Runtime**: Runtime files like sockets and PIDs (`user_runtime_dir`, `site_runtime_dir`)\n\nApp dirs have both `user_*` (per-user, writable) and `site_*` (system-wide, read-only) variants where applicable.\n\n**User media directories** — standard user-facing folders, not scoped to app name:\n\n- **Documents** (`user_documents_dir`), **Downloads** (`user_downloads_dir`)\n- **Pictures** (`user_pictures_dir`), **Videos** (`user_videos_dir`), **Music** (`user_music_dir`)\n- **Desktop** (`user_desktop_dir`), **Projects** (`user_projects_dir`)\n- **Public share** (`user_publicshare_dir`), **Templates** (`user_templates_dir`)\n- **Fonts** (`user_fonts_dir`) — user-writable font installation directory\n- **Executable** (`user_bin_dir`, `site_bin_dir`), **Applications** (`user_applications_dir`, `site_applications_dir`)\n\n## Documentation\n\nFull documentation is available at [platformdirs.readthedocs.io](https://platformdirs.readthedocs.io):\n\n- **[Getting started tutorial](https://platformdirs.readthedocs.io/en/latest/tutorial.html)** -- learn core concepts\n  through real-world examples\n- **[How-to guides](https://platformdirs.readthedocs.io/en/latest/howto.html)** -- recipes for common tasks and\n  platform-specific tips\n- **[API reference](https://platformdirs.readthedocs.io/en/latest/api.html)** -- complete list of functions and classes\n- **[Platform details](https://platformdirs.readthedocs.io/en/latest/platforms.html)** -- default paths for each\n  operating system\n\nContributions are welcome! See [CONTRIBUTING.md](https://github.com/tox-dev/platformdirs/blob/main/CONTRIBUTING.md) for\ndetails.\n",
+        "description_content_type": "text/markdown",
+        "keywords": [
+          "appdirs",
+          "application",
+          "cache",
+          "directory",
+          "log",
+          "user"
+        ],
+        "maintainer_email": "Bernát Gábor <gaborjbernat@gmail.com>, Julian Berman <Julian@GrayVines.com>, Ofek Lev <oss@ofek.dev>, Ronny Pfannschmidt <opensource@ronnypfannschmidt.de>",
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Developers",
+          "Operating System :: OS Independent",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3 :: Only",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: 3.15",
+          "Programming Language :: Python :: Implementation :: CPython",
+          "Programming Language :: Python :: Implementation :: PyPy",
+          "Topic :: Software Development :: Libraries :: Python Modules"
+        ],
+        "requires_python": ">=3.11",
+        "project_url": [
+          "Changelog, https://platformdirs.readthedocs.io/en/latest/changelog.html",
+          "Documentation, https://platformdirs.readthedocs.io",
+          "Homepage, https://github.com/tox-dev/platformdirs",
+          "Source, https://github.com/tox-dev/platformdirs",
+          "Tracker, https://github.com/tox-dev/platformdirs/issues"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/a0/f4/c67b0b3f1b9245e8d266f0f112c500d50e5b4e83cb6f3b71b6528104182a/requests-2.34.2-py3-none-any.whl",
+        "archive_info": {
+          "hash": "sha256=2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+          "hashes": {
+            "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0"
+          }
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "requests",
+        "version": "2.34.2",
+        "dynamic": [
+          "license-file"
+        ],
+        "summary": "Python HTTP for Humans.",
+        "description": "# Requests\n\n[![Version](https://img.shields.io/pypi/v/requests.svg?maxAge=86400)](https://pypi.org/project/requests/)\n[![Supported Versions](https://img.shields.io/pypi/pyversions/requests.svg)](https://pypi.org/project/requests)\n[![Downloads](https://static.pepy.tech/badge/requests/month)](https://pepy.tech/project/requests)\n[![Contributors](https://img.shields.io/github/contributors/psf/requests.svg)](https://github.com/psf/requests/graphs/contributors)\n[![Documentation](https://readthedocs.org/projects/requests/badge/?version=latest)](https://requests.readthedocs.io)\n\n**Requests** is a simple, yet elegant, HTTP library.\n\n```python\n>>> import requests\n>>> r = requests.get('https://httpbin.org/basic-auth/user/pass', auth=('user', 'pass'))\n>>> r.status_code\n200\n>>> r.headers['content-type']\n'application/json; charset=utf8'\n>>> r.encoding\n'utf-8'\n>>> r.text\n'{\"authenticated\": true, ...'\n>>> r.json()\n{'authenticated': True, ...}\n```\n\nRequests allows you to send HTTP/1.1 requests extremely easily. There’s no need to manually add query strings to your URLs, or to form-encode your `PUT` & `POST` data — but nowadays, just use the `json` method!\n\nRequests is one of the most downloaded Python packages today, pulling in around `300M downloads / week` — according to GitHub, Requests is currently [depended upon](https://github.com/psf/requests/network/dependents?package_id=UGFja2FnZS01NzA4OTExNg%3D%3D) by `4,000,000+` repositories.\n\n## Installing Requests and Supported Versions\n\nRequests is available on PyPI:\n\n```console\n$ python -m pip install requests\n```\n\nRequests officially supports Python 3.10+.\n\n## Supported Features & Best–Practices\n\nRequests is ready for the demands of building robust and reliable HTTP–speaking applications, for the needs of today.\n\n- Keep-Alive & Connection Pooling\n- International Domains and URLs\n- Sessions with Cookie Persistence\n- Browser-style TLS/SSL Verification\n- Basic & Digest Authentication\n- Familiar `dict`–like Cookies\n- Automatic Content Decompression and Decoding\n- Multi-part File Uploads\n- SOCKS Proxy Support\n- Connection Timeouts\n- Streaming Downloads\n- Automatic honoring of `.netrc`\n- Chunked HTTP Requests\n\n## Cloning the repository\n\nWhen cloning the Requests repository, you may need to add the `-c\nfetch.fsck.badTimezone=ignore` flag to avoid an error about a bad commit timestamp (see\n[this issue](https://github.com/psf/requests/issues/2690) for more background):\n\n```shell\ngit clone -c fetch.fsck.badTimezone=ignore https://github.com/psf/requests.git\n```\n\nYou can also apply this setting to your global Git config:\n\n```shell\ngit config --global fetch.fsck.badTimezone ignore\n```\n\n---\n\n[![Kenneth Reitz](https://raw.githubusercontent.com/psf/requests/main/ext/kr.png)](https://kennethreitz.org) [![Python Software Foundation](https://raw.githubusercontent.com/psf/requests/main/ext/psf.png)](https://www.python.org/psf)\n",
+        "description_content_type": "text/markdown",
+        "author_email": "Kenneth Reitz <me@kennethreitz.org>",
+        "maintainer_email": "Ian Stapleton Cordasco <graffatcolmingov@gmail.com>, Nate Prewitt <nate.prewitt@gmail.com>",
+        "license": "Apache-2.0",
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Environment :: Web Environment",
+          "Intended Audience :: Developers",
+          "License :: OSI Approved :: Apache Software License",
+          "Natural Language :: English",
+          "Operating System :: OS Independent",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: 3.15",
+          "Programming Language :: Python :: 3 :: Only",
+          "Programming Language :: Python :: Implementation :: CPython",
+          "Programming Language :: Python :: Implementation :: PyPy",
+          "Programming Language :: Python :: Free Threading :: 2 - Beta",
+          "Topic :: Internet :: WWW/HTTP",
+          "Topic :: Software Development :: Libraries"
+        ],
+        "requires_dist": [
+          "charset_normalizer<4,>=2",
+          "idna<4,>=2.5",
+          "urllib3<3,>=1.26",
+          "certifi>=2023.5.7",
+          "PySocks!=1.5.7,>=1.5.6; extra == \"socks\"",
+          "chardet<8,>=3.0.2; extra == \"use-chardet-on-py3\""
+        ],
+        "requires_python": ">=3.10",
+        "project_url": [
+          "Documentation, https://requests.readthedocs.io",
+          "Source, https://github.com/psf/requests"
+        ],
+        "provides_extra": [
+          "security",
+          "socks",
+          "use-chardet-on-py3"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/f1/87/c94855590fde39c87cf671d242e555984d93e76d2029a6a3ad3a67a072ad/requests_ratelimiter-0.10.0-py3-none-any.whl",
+        "archive_info": {
+          "hash": "sha256=79a3e44c13de8d72705512696b44b94265bd96d997580c73e480373814af228e",
+          "hashes": {
+            "sha256": "79a3e44c13de8d72705512696b44b94265bd96d997580c73e480373814af228e"
+          }
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "requests-ratelimiter",
+        "version": "0.10.0",
+        "summary": "Rate-limiting for the requests library",
+        "description": "# Requests-Ratelimiter\n[![Build\nstatus](https://github.com/JWCook/requests-ratelimiter/workflows/Build/badge.svg)](https://github.com/JWCook/requests-ratelimiter/actions)\n[![Codecov](https://codecov.io/gh/JWCook/requests-ratelimiter/branch/main/graph/badge.svg)](https://codecov.io/gh/JWCook/requests-ratelimiter)\n[![Documentation Status](https://img.shields.io/readthedocs/requests-ratelimiter/stable?label=docs)](https://requests-ratelimiter.readthedocs.io)\n[![PyPI](https://img.shields.io/pypi/v/requests-ratelimiter?color=blue)](https://pypi.org/project/requests-ratelimiter)\n[![Conda](https://img.shields.io/conda/vn/conda-forge/requests-ratelimiter?color=blue)](https://anaconda.org/conda-forge/requests-ratelimiter)\n[![PyPI - Python Versions](https://img.shields.io/pypi/pyversions/requests-ratelimiter)](https://pypi.org/project/requests-ratelimiter)\n[![PyPI - Format](https://img.shields.io/pypi/format/requests-ratelimiter?color=blue)](https://pypi.org/project/requests-ratelimiter)\n\nThis package is a simple wrapper around [pyrate-limiter](https://github.com/vutran1710/PyrateLimiter)\nthat adds convenient integration with the [requests](https://requests.readthedocs.io) library.\n\nFull project documentation can be found at [requests-ratelimiter.readthedocs.io](https://requests-ratelimiter.readthedocs.io).\n\n\n# Features\n* `pyrate-limiter` is a general-purpose rate-limiting library that implements the leaky bucket\n  algorithm, supports multiple rate limits, and has optional persistence with SQLite and Redis\n  backends\n* `requests-ratelimiter` adds some conveniences for sending rate-limited HTTP requests with the\n  `requests` library\n* It can be used as either a\n  [session](https://requests.readthedocs.io/en/latest/user/advanced/#session-objects) or a\n  [transport adapter](https://requests.readthedocs.io/en/latest/user/advanced/#transport-adapters)\n* It can also be used as a mixin, for compatibility with other `requests`-based libraries\n* Rate limits are tracked separately per host\n* Different rate limits can optionally be applied to different hosts\n\n# Installation\n```\npip install requests-ratelimiter\n```\n\n# Usage\n\n## Usage Options\nThere are three ways to use `requests-ratelimiter`:\n\n### Session\nThe simplest option is\n[`LimiterSession`](https://requests-ratelimiter.readthedocs.io/en/stable/reference.html#requests_ratelimiter.LimiterSession),\nwhich can be used as a drop-in replacement for\n[`requests.Session`](https://requests.readthedocs.io/en/latest/api/#requests.Session).\n\nNote: By default, each session will perform rate limiting independently. If you are using a multi-threaded environment\nor multiple processes, you should use a persistent backend like SQLite or Redis which can persist the rate limit across\nthreads, processes, and/or application restarts. When using `requests-ratelimiter` as part of a web application, it is\nrecommended to use a persistent backend to ensure that the rate limit is shared across all requests.\n\nExample:\n```python\nfrom requests_ratelimiter import LimiterSession\nfrom time import time\n\n# Apply a rate limit of 5 requests per second to all requests\nsession = LimiterSession(per_second=5)\nstart = time()\n\n# Send requests that stay within the defined rate limit\nfor i in range(20):\n    response = session.get('https://httpbin.org/get')\n    print(f'[t+{time()-start:.2f}] Sent request {i+1}')\n```\n\nExample output:\n```bash\n[t+0.22] Sent request 1\n[t+0.26] Sent request 2\n[t+0.30] Sent request 3\n[t+0.34] Sent request 4\n[t+0.39] Sent request 5\n[t+1.24] Sent request 6\n[t+1.28] Sent request 7\n[t+1.32] Sent request 8\n[t+1.37] Sent request 9\n[t+1.41] Sent request 10\n[t+2.04] Sent request 11\n...\n```\n\n### Adapter\nFor more advanced usage,\n[`LimiterAdapter`](https://requests-ratelimiter.readthedocs.io/en/stable/reference.html#requests_ratelimiter.LimiterAdapter)\nis available to be used as a\n[transport adapter](https://requests.readthedocs.io/en/latest/user/advanced/#transport-adapters).\n\nExample:\n```python\nfrom requests import Session\nfrom requests_ratelimiter import LimiterAdapter\n\nsession = Session()\n\n# Apply a rate-limit (5 requests per second) to all requests\nadapter = LimiterAdapter(per_second=5)\nsession.mount('http://', adapter)\nsession.mount('https://', adapter)\n\n# Send rate-limited requests\nfor user_id in range(100):\n    response = session.get(f'https://api.some_site.com/v1/users/{user_id}')\n    print(response.json())\n```\n\n### Mixin\nFinally,\n[`LimiterMixin`](https://requests-ratelimiter.readthedocs.io/en/stable/reference.html#requests_ratelimiter.LimiterMixin)\nis available for advanced use cases in which you want add rate-limiting features to a custom session\nor adapter class. See\n[Custom Session Example](#custom-session-example-requests-cache) below for an example.\n\n## Rate Limit Settings\n### Basic Settings\nThe following parameters are available for the most common rate limit intervals:\n* `per_second`: Max requests per second\n* `per_minute`: Max requests per minute\n* `per_hour`: Max requests per hour\n* `per_day`: Max requests per day\n* `per_month`: Max requests per month\n* `burst`: Max number of consecutive requests allowed before applying per-second rate-limiting\n\n<!-- TODO: Section explaining burst rate limit -->\n\n### Advanced Settings\nIf you need to define more complex rate limits, you can use `Limiter` directly.\nNote that it must be used with `HostBucketFactory` if you want per-host rate-limiting.\n\n```python\nfrom pyrate_limiter import Duration, Rate, Limiter\nfrom requests_ratelimiter import LimiterSession, HostBucketFactory\n\nnanocentury_rate = Rate(10, Duration.SECOND * 3.156)\nfortnight_rate = Rate(1000, Duration.DAY * 14)\ntrimonthly_rate = Rate(10000, Duration.DAY * 90)\n\n# This factory object is required for per-host rate-limiting\nfactory = HostBucketFactory(rates=[nanocentury_rate, fortnight_rate, trimonthly_rate])\nlimiter = Limiter(factory)\nsession = LimiterSession(limiter=limiter)\n```\n\nSee [pyrate-limiter docs](https://pyratelimiter.readthedocs.io/en/latest/#basic-usage) for more `Limiter` usage details.\n\n## Backends\nBy default, rate limits are tracked in memory and are not persistent. You can optionally use either\nSQLite or Redis to persist rate limits across threads, processes, and/or application restarts.\nYou can specify which backend to use with the `bucket_class` argument. For example, to use SQLite:\n```python\nfrom pyrate_limiter import SQLiteBucket\nfrom requests_ratelimiter import LimiterSession\n\nsession = LimiterSession(per_second=5, bucket_class=SQLiteBucket)\n```\n\nSee [pyrate-limiter docs](https://pyratelimiter.readthedocs.io/en/latest/#backends) for more details.\n\n## Other Features\n### Per-Host Rate Limit Tracking\nWith either `LimiterSession` or `LimiterAdapter`, rate limits are tracked separately for each host.\nIn other words, requests sent to one host will not count against the rate limit for any other hosts:\n\n```python\nsession = LimiterSession(per_second=5)\n\n# Make requests for two different hosts\nfor _ in range(10):\n    response = session.get(f'https://httpbin.org/get')\n    print(response.json())\n    session.get(f'https://httpbingo.org/get')\n    print(response.json())\n```\n\nIf you have a case where multiple hosts share the same rate limit, you can disable this behavior\nwith the `per_host` option:\n```python\nsession = LimiterSession(per_second=5, per_host=False)\n```\n\n### Per-Host Rate Limit Definitions\nWith `LimiterAdapter`, you can apply different rate limits to different hosts or URLs:\n```python\n# Apply a different set of rate limits (2/second and 100/minute) to a specific host\nadapter_2 = LimiterAdapter(per_second=2, per_minute=100)\nsession.mount('https://api.some_site.com', adapter_2)\n```\n\nBehavior for matching requests is the same as other transport adapters: `requests` will use the\nadapter with the most specific (i.e., longest) URL prefix that matches a given request. For example:\n```python\nsession.mount('https://api.some_site.com/v1', adapter_3)\nsession.mount('https://api.some_site.com/v1/users', adapter_4)\n\n# This request will use adapter_3\nsession.get('https://api.some_site.com/v1/')\n\n# This request will use adapter_4\nsession.get('https://api.some_site.com/v1/users/1234')\n```\n\n### Custom Tracking\nFor advanced use cases, you can define your own custom tracking behavior with the `bucket` option.\nFor example, an API that enforces rate limits based on a tenant ID, this feature can be used to track\nrate limits per tenant. If `bucket` is specified, host tracking is disabled.\n\nNote: It is advisable to use SQLite or Redis backends when using custom tracking because using the default backend\neach session will track rate limits independently, even if both sessions call the same URL.\n```python\nsessionA = LimiterSession(per_second=5, bucket='tenant1')\nsessionB = LimiterSession(per_second=5, bucket='tenant2')\n```\n\n### Rate Limit Error Handling\nSometimes, server-side rate limiting may not behave exactly as documented (or may not be documented\nat all). Or you might encounter other scenarios where your client-side limit gets out of sync with\nthe server-side limit. Typically, a server will send a `429: Too Many Requests` response for an\nexceeded rate limit.\n\nWhen this happens, `requests-ratelimiter` will adjust its request log in an attempt to catch up to\nthe server-side limit. If a server sends a different status code other than 429 to indicate an\nexceeded limit, you can set this with `limit_statuses`:\n```python\nsession = LimiterSession(per_second=5, limit_statuses=[429, 500])\n```\n\nOr if you would prefer to disable this behavior and handle it yourself:\n```python\nsession = LimiterSession(per_second=5, limit_statuses=[])\n```\n\n# Compatibility\nThere are many other useful libraries out there that add features to `requests`, most commonly by\nextending or modifying\n[requests.Session](https://requests.readthedocs.io/en/latest/api/#requests.Session) or\n[requests.HTTPAdapter](https://requests.readthedocs.io/en/latest/api/#requests.adapters.HTTPAdapter).\n\nTo use `requests-ratelimiter` with one of these libraries, you have a few different options:\n1. If the library provides a custom `Session` class, mount a `LimiterAdapter` on it\n2. Or use `LimiterMixin` to create a custom `Session` class with features from both libraries\n3. If the library provides a custom `Adapter` class, use `LimiterMixin` to create a custom `Adapter`\n   class with features from both libraries\n\n## Custom Session Example: Requests-Cache\nFor example, to combine with [requests-cache](https://github.com/requests-cache/requests-cache), which\nalso includes a separate mixin class:\n```python\nfrom requests import Session\nfrom requests_cache import CacheMixin\nfrom requests_ratelimiter import LimiterMixin, SQLiteBucket\n\n\nclass CachedLimiterSession(CacheMixin, LimiterMixin, Session):\n    \"\"\"\n    Session class with caching and rate-limiting behavior. Accepts arguments for both\n    LimiterSession and CachedSession.\n    \"\"\"\n\n\n# Optionally use SQLite as both the bucket backend and the cache backend\nsession = CachedLimiterSession(\n    per_second=5,\n    cache_name='cache.db',\n    bucket_class=SQLiteBucket,\n    bucket_kwargs={\n        \"path\": \"cache.db\",\n        'isolation_level': \"EXCLUSIVE\",\n        'check_same_thread': False,\n    },\n)\n```\n\nThis example has an extra benefit: cache hits won't count against your rate limit!\n",
+        "description_content_type": "text/markdown",
+        "keywords": [
+          "leaky-bucket",
+          "rate-limiting",
+          "requests"
+        ],
+        "author": "Jordan Cook",
+        "classifier": [
+          "Development Status :: 4 - Beta",
+          "Intended Audience :: Developers",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: 3.15",
+          "Typing :: Typed"
+        ],
+        "requires_dist": [
+          "pyrate-limiter<5,>=4.1",
+          "requests>=2.20"
+        ],
+        "requires_python": ">=3.10",
+        "project_url": [
+          "homepage, https://github.com/JWCook/requests-ratelimiter",
+          "repository, https://github.com/JWCook/requests-ratelimiter",
+          "documentation, https://requests-ratelimiter.readthedocs.io"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+        "archive_info": {
+          "hash": "sha256=481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+          "hashes": {
+            "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+          }
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "typing_extensions",
+        "version": "4.16.0",
+        "summary": "Backported and Experimental Type Hints for Python 3.9+",
+        "description": "# Typing Extensions\n\n[![Chat at https://gitter.im/python/typing](https://badges.gitter.im/python/typing.svg)](https://gitter.im/python/typing)\n\n[Documentation](https://typing-extensions.readthedocs.io/en/latest/#) –\n[PyPI](https://pypi.org/project/typing-extensions/)\n\n## Overview\n\nThe `typing_extensions` module serves two related purposes:\n\n- Enable use of new type system features on older Python versions. For example,\n  `typing.TypeGuard` is new in Python 3.10, but `typing_extensions` allows\n  users on previous Python versions to use it too.\n- Enable experimentation with new type system PEPs before they are accepted and\n  added to the `typing` module.\n\n`typing_extensions` is treated specially by static type checkers such as\nmypy and pyright. Objects defined in `typing_extensions` are treated the same\nway as equivalent forms in `typing`.\n\n`typing_extensions` uses\n[Semantic Versioning](https://semver.org/). The\nmajor version will be incremented only for backwards-incompatible changes.\nTherefore, it's safe to depend\non `typing_extensions` like this: `typing_extensions ~=x.y`,\nwhere `x.y` is the first version that includes all features you need.\n[This](https://packaging.python.org/en/latest/specifications/version-specifiers/#compatible-release)\nis equivalent to `typing_extensions >=x.y, <(x+1)`. Do not depend on `~= x.y.z`\nunless you really know what you're doing; that defeats the purpose of\nsemantic versioning.\n\n## Included items\n\nSee [the documentation](https://typing-extensions.readthedocs.io/en/latest/#) for a\ncomplete listing of module contents.\n\n## Contributing\n\nSee [CONTRIBUTING.md](https://github.com/python/typing_extensions/blob/main/CONTRIBUTING.md)\nfor how to contribute to `typing_extensions`.\n\n",
+        "description_content_type": "text/markdown",
+        "keywords": [
+          "annotations",
+          "backport",
+          "checker",
+          "checking",
+          "function",
+          "hinting",
+          "hints",
+          "type",
+          "typechecking",
+          "typehinting",
+          "typehints",
+          "typing"
+        ],
+        "author_email": "\"Guido van Rossum, Jukka Lehtosalo, Łukasz Langa, Michael Lee\" <levkivskyi@gmail.com>",
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Environment :: Console",
+          "Intended Audience :: Developers",
+          "Operating System :: OS Independent",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3 :: Only",
+          "Programming Language :: Python :: 3.9",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: 3.15",
+          "Topic :: Software Development"
+        ],
+        "requires_python": ">=3.9",
+        "project_url": [
+          "Bug Tracker, https://github.com/python/typing_extensions/issues",
+          "Changes, https://github.com/python/typing_extensions/blob/main/CHANGELOG.md",
+          "Documentation, https://typing-extensions.readthedocs.io/",
+          "Home, https://github.com/python/typing_extensions",
+          "Q & A, https://github.com/python/typing/discussions",
+          "Repository, https://github.com/python/typing_extensions"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/8f/b7/559f59d57d18b44c6d1250d2eeaa676e028b9c527431f5d0736478a73ba1/Unidecode-1.4.0-py3-none-any.whl",
+        "archive_info": {
+          "hash": "sha256=c3c7606c27503ad8d501270406e345ddb480a7b5f38827eafe4fa82a137f0021",
+          "hashes": {
+            "sha256": "c3c7606c27503ad8d501270406e345ddb480a7b5f38827eafe4fa82a137f0021"
+          }
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.1",
+        "name": "Unidecode",
+        "version": "1.4.0",
+        "platform": [
+          "UNKNOWN"
+        ],
+        "summary": "ASCII transliterations of Unicode text",
+        "description": "Unidecode, lossy ASCII transliterations of Unicode text\n=======================================================\n\nIt often happens that you have text data in Unicode, but you need to\nrepresent it in ASCII. For example when integrating with legacy code that\ndoesn't support Unicode, or for ease of entry of non-Roman names on a US\nkeyboard, or when constructing ASCII machine identifiers from human-readable\nUnicode strings that should still be somewhat intelligible. A popular example\nof this is when making an URL slug from an article title.\n\n**Unidecode is not a replacement for fully supporting Unicode for strings in\nyour program. There are a number of caveats that come with its use,\nespecially when its output is directly visible to users. Please read the rest\nof this README before using Unidecode in your project.**\n\nIn most of examples listed above you could represent Unicode characters as\n``???`` or ``\\\\15BA\\\\15A0\\\\1610``, to mention two extreme cases. But that's\nnearly useless to someone who actually wants to read what the text says.\n\nWhat Unidecode provides is a middle road: the function ``unidecode()`` takes\nUnicode data and tries to represent it in ASCII characters (i.e., the\nuniversally displayable characters between 0x00 and 0x7F), where the\ncompromises taken when mapping between two character sets are chosen to be\nnear what a human with a US keyboard would choose.\n\nThe quality of resulting ASCII representation varies. For languages of\nwestern origin it should be between perfect and good. On the other hand\ntransliteration (i.e., conveying, in Roman letters, the pronunciation\nexpressed by the text in some other writing system) of languages like\nChinese, Japanese or Korean is a very complex issue and this library does\nnot even attempt to address it. It draws the line at context-free\ncharacter-by-character mapping. So a good rule of thumb is that the further\nthe script you are transliterating is from Latin alphabet, the worse the\ntransliteration will be.\n\nGenerally Unidecode produces better results than simply stripping accents from\ncharacters (which can be done in Python with built-in functions). It is based\non hand-tuned character mappings that for example also contain ASCII\napproximations for symbols and non-Latin alphabets.\n\n**Note that some people might find certain transliterations offending.** Most\ncommon examples include characters that are used in multiple languages. A user\nexpects a character to be transliterated in their language but Unidecode uses a\ntransliteration for a different language. It's best to not use Unidecode for\nstrings that are directly visible to users of your application. See also the\n*Frequently Asked Questions* section for more info on common problems.\n\nThis is a Python port of ``Text::Unidecode`` Perl module by Sean M. Burke\n<sburke@cpan.org>.\n\n\nModule content\n--------------\n\nThis library contains a function that takes a string object, possibly\ncontaining non-ASCII characters, and returns a string that can be safely\nencoded to ASCII::\n\n    >>> from unidecode import unidecode\n    >>> unidecode('kožušček')\n    'kozuscek'\n    >>> unidecode('30 \\U0001d5c4\\U0001d5c6/\\U0001d5c1')\n    '30 km/h'\n    >>> unidecode('\\u5317\\u4EB0')\n    'Bei Jing '\n\nYou can also specify an *errors* argument to ``unidecode()`` that determines\nwhat Unidecode does with characters that are not present in its transliteration\ntables. The default is ``'ignore'`` meaning that Unidecode will ignore those\ncharacters (replace them with an empty string). ``'strict'`` will raise a\n``UnidecodeError``. The exception object will contain an *index* attribute that\ncan be used to find the offending character. ``'replace'`` will replace them\nwith ``'?'`` (or another string, specified in the *replace_str* argument).\n``'preserve'`` will keep the original, non-ASCII character in the string. Note\nthat if ``'preserve'`` is used the string returned by ``unidecode()`` will not\nbe ASCII-encodable!::\n\n    >>> unidecode('\\ue000') # unidecode does not have replacements for Private Use Area characters\n    ''\n    >>> unidecode('\\ue000', errors='strict')\n    Traceback (most recent call last):\n    ...\n    unidecode.UnidecodeError: no replacement found for character '\\ue000' in position 0\n\nA utility is also included that allows you to transliterate text from the\ncommand line in several ways. Reading from standard input::\n\n    $ echo hello | unidecode\n    hello\n\nfrom a command line argument::\n\n    $ unidecode -c hello\n    hello\n\nor from a file::\n\n    $ unidecode hello.txt\n    hello\n\nThe default encoding used by the utility depends on your system locale. You can\nspecify another encoding with the ``-e`` argument. See ``unidecode --help`` for\na full list of available options.\n\nRequirements\n------------\n\nNothing except Python itself. Unidecode supports Python 3.7 or later.\n\nYou need a Python build with \"wide\" Unicode characters (also called \"UCS-4\nbuild\") in order for Unidecode to work correctly with characters outside of\nBasic Multilingual Plane (BMP). Common characters outside BMP are bold, italic,\nscript, etc. variants of the Latin alphabet intended for mathematical notation.\nSurrogate pair encoding of \"narrow\" builds is not supported in Unidecode.\n\nIf your Python build supports \"wide\" Unicode the following expression will\nreturn True::\n\n    >>> import sys\n    >>> sys.maxunicode > 0xffff\n    True\n\nSee `PEP 261 <https://www.python.org/dev/peps/pep-0261/>`_ for details\nregarding support for \"wide\" Unicode characters in Python.\n\n\nInstallation\n------------\n\nTo install the latest version of Unidecode from the Python package index, use\nthese commands::\n\n    $ pip install unidecode\n\nTo install Unidecode from the source distribution and run unit tests, use::\n\n    $ python setup.py install\n    $ python setup.py test\n\nFrequently asked questions\n--------------------------\n\nGerman umlauts are transliterated incorrectly\n    Latin letters \"a\", \"o\" and \"u\" with diaeresis are transliterated by\n    Unidecode as \"a\", \"o\", \"u\", *not* according to German rules \"ae\", \"oe\",\n    \"ue\". This is intentional and will not be changed. Rationale is that these\n    letters are used in languages other than German (for example, Finnish and\n    Turkish). German text transliterated without the extra \"e\" is much more\n    readable than other languages transliterated using German rules. A\n    workaround is to do your own replacements of these characters before\n    passing the string to ``unidecode()``.\n\nJapanese Kanji is transliterated as Chinese\n    Same as with Latin letters with accents discussed in the answer above, the\n    Unicode standard encodes letters, not letters in a certain language or\n    their meaning. With Japanese and Chinese this is even more evident because\n    the same letter can have very different transliterations depending on the\n    language it is used in. Since Unidecode does not do language-specific\n    transliteration (see next question), it must decide on one. For certain\n    characters that are used in both Japanese and Chinese the decision was to\n    use Chinese transliterations. If you intend to transliterate Japanese,\n    Chinese or Korean text please consider using other libraries which do\n    language-specific transliteration, such as `Unihandecode\n    <https://github.com/miurahr/unihandecode>`_.\n\nUnidecode should support localization (e.g. a language or country parameter, inspecting system locale, etc.)\n    Language-specific transliteration is a complicated problem and beyond the\n    scope of this library. Changes related to this will not be accepted. Please\n    consider using other libraries which do provide this capability, such as\n    `Unihandecode <https://github.com/miurahr/unihandecode>`_.\n\nUnidecode should automatically detect the language of the text being transliterated\n    Language detection is a completely separate problem and beyond the scope of\n    this library.\n\nUnidecode should use a permissive license such as MIT or the BSD license.\n    The maintainer of Unidecode believes that providing access to source code\n    on redistribution is a fair and reasonable request when basing products on\n    voluntary work of many contributors. If the license is not suitable for\n    you, please consider using other libraries, such as `text-unidecode\n    <https://github.com/kmike/text-unidecode>`_.\n\nUnidecode produces completely wrong results (e.g. \"u\" with diaeresis transliterating as \"A 1/4 \")\n    The strings you are passing to Unidecode have been wrongly decoded\n    somewhere in your program. For example, you might be decoding utf-8 encoded\n    strings as latin1. With a misconfigured terminal, locale and/or a text\n    editor this might not be immediately apparent. Inspect your strings with\n    ``repr()`` and consult the\n    `Unicode HOWTO <https://docs.python.org/3/howto/unicode.html>`_.\n\nWhy does Unidecode not replace \\\\u and \\\\U backslash escapes in my strings?\n    Unidecode knows nothing about escape sequences. Interpreting these sequences\n    and replacing them with actual Unicode characters in string literals is the\n    task of the Python interpreter. If you are asking this question you are\n    very likely misunderstanding the purpose of this library. Consult the\n    `Unicode HOWTO <https://docs.python.org/3/howto/unicode.html>`_ and possibly\n    the ``unicode_escape`` encoding in the standard library.\n\nI've upgraded Unidecode and now some URLs on my website return 404 Not Found.\n    This is an issue with the software that is running your website, not\n    Unidecode. Occasionally, new versions of Unidecode library are released\n    which contain improvements to the transliteration tables. This means that\n    you cannot rely that ``unidecode()`` output will not change across\n    different versions of Unidecode library. If you use ``unidecode()`` to\n    generate URLs for your website, either generate the URL slug once and store\n    it in the database or lock your dependency of Unidecode to one specific\n    version.\n\nSome of the issues in this section are discussed in more detail in `this blog\npost <https://www.tablix.org/~avian/blog/archives/2013/09/python_unidecode_release_0_04_14/>`_.\n\n\nPerformance notes\n-----------------\n\nBy default, ``unidecode()`` optimizes for the use case where most of the strings\npassed to it are already ASCII-only and no transliteration is necessary (this\ndefault might change in future versions).\n\nFor performance critical applications, two additional functions are exposed:\n\n``unidecode_expect_ascii()`` is optimized for ASCII-only inputs (approximately\n5 times faster than ``unidecode_expect_nonascii()`` on 10 character strings,\nmore on longer strings), but slightly slower for non-ASCII inputs.\n\n``unidecode_expect_nonascii()`` takes approximately the same amount of time on\nASCII and non-ASCII inputs, but is slightly faster for non-ASCII inputs than\n``unidecode_expect_ascii()``.\n\nApart from differences in run time, both functions produce identical results.\nFor most users of Unidecode, the difference in performance should be\nnegligible.\n\n\nSource\n------\n\nYou can get the latest development version of Unidecode with::\n\n    $ git clone https://www.tablix.org/~avian/git/unidecode.git\n\nThere is also an official mirror of this repository on GitHub at\nhttps://github.com/avian2/unidecode\n\n\nContact\n-------\n\nPlease make sure to read the `Frequently asked questions`_ section above before\ncontacting the maintainer.\n\nBug reports, patches and suggestions for Unidecode can be sent to\ntomaz.solc@tablix.org.\n\nAlternatively, you can also open a ticket or pull request at\nhttps://github.com/avian2/unidecode\n\n\nCopyright\n---------\n\nOriginal character transliteration tables:\n\nCopyright 2001, Sean M. Burke <sburke@cpan.org>, all rights reserved.\n\nPython code and later additions:\n\nCopyright 2025, Tomaž Šolc <tomaz.solc@tablix.org>\n\nThis program is free software; you can redistribute it and/or modify it\nunder the terms of the GNU General Public License as published by the Free\nSoftware Foundation; either version 2 of the License, or (at your option)\nany later version.\n\nThis program is distributed in the hope that it will be useful, but WITHOUT\nANY WARRANTY; without even the implied warranty of MERCHANTABILITY or\nFITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for\nmore details.\n\nYou should have received a copy of the GNU General Public License along\nwith this program; if not, write to the Free Software Foundation, Inc., 51\nFranklin Street, Fifth Floor, Boston, MA 02110-1301 USA.  The programs and\ndocumentation in this dist are distributed in the hope that they will be\nuseful, but without any warranty; without even the implied warranty of\nmerchantability or fitness for a particular purpose.\n\n..\n    vim: set filetype=rst:\n\n\n",
+        "home_page": "UNKNOWN",
+        "author": "Tomaz Solc",
+        "author_email": "tomaz.solc@tablix.org",
+        "license": "GPL",
+        "classifier": [
+          "License :: OSI Approved :: GNU General Public License v2 or later (GPLv2+)",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.7",
+          "Programming Language :: Python :: 3.8",
+          "Programming Language :: Python :: 3.9",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: Implementation :: CPython",
+          "Programming Language :: Python :: Implementation :: PyPy",
+          "Topic :: Text Processing",
+          "Topic :: Text Processing :: Filters"
+        ],
+        "requires_python": ">=3.7"
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/58/99/111749eea2948571e3d025ad97bf19ea8b7ee125f8ba38b54e891564430a/jellyfish-1.3.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "archive_info": {
+          "hash": "sha256=0d67d2f4b80e0c7450feb88fa72a79933f81f94f4d2205a6140b25f748af6604",
+          "hashes": {
+            "sha256": "0d67d2f4b80e0c7450feb88fa72a79933f81f94f4d2205a6140b25f748af6604"
+          }
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "jellyfish",
+        "version": "1.3.0",
+        "classifier": [
+          "Programming Language :: Rust",
+          "Programming Language :: Python :: Implementation :: CPython",
+          "Programming Language :: Python :: Implementation :: PyPy",
+          "License :: OSI Approved :: MIT License",
+          "Operating System :: OS Independent",
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Developers"
+        ],
+        "requires_python": ">=3.11",
+        "project_url": [
+          "documentation, https://jpt.sh/projects/jellyfish/",
+          "homepage, https://jpt.sh/projects/jellyfish/",
+          "repository, https://codeberg.org/jpt/jellyfish/"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/94/80/1d27f7084b983b7cfd1fb35e65a38276d9eddfdcdabc0922bb26cf9521bc/pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+        "archive_info": {
+          "hash": "sha256=93bfb2459195406a518e2f487a9bbf01df240175f31e06f5a252ac6734c7bbf0",
+          "hashes": {
+            "sha256": "93bfb2459195406a518e2f487a9bbf01df240175f31e06f5a252ac6734c7bbf0"
+          }
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "PyYAML",
+        "version": "6.0.4",
+        "dynamic": [
+          "author",
+          "author-email",
+          "classifier",
+          "description",
+          "download-url",
+          "home-page",
+          "license",
+          "license-file",
+          "platform",
+          "project-url",
+          "requires-python",
+          "summary"
+        ],
+        "platform": [
+          "Any"
+        ],
+        "summary": "YAML parser and emitter for Python",
+        "description": "YAML is a data serialization format designed for human readability\nand interaction with scripting languages.  PyYAML is a YAML parser\nand emitter for Python.\n\nPyYAML features a complete YAML 1.1 parser, Unicode support, pickle\nsupport, capable extension API, and sensible error messages.  PyYAML\nsupports standard YAML tags and provides Python-specific tags that\nallow to represent an arbitrary Python object.\n\nPyYAML is applicable for a broad range of tasks from complex\nconfiguration files to object serialization and persistence.\n",
+        "home_page": "https://pyyaml.org/",
+        "download_url": "https://pypi.org/project/PyYAML/",
+        "author": "Kirill Simonov",
+        "author_email": "xi@resolvent.net",
+        "license": "MIT",
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Developers",
+          "License :: OSI Approved :: MIT License",
+          "Operating System :: OS Independent",
+          "Programming Language :: Cython",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: 3.15",
+          "Programming Language :: Python :: Implementation :: CPython",
+          "Programming Language :: Python :: Implementation :: PyPy",
+          "Topic :: Software Development :: Libraries :: Python Modules",
+          "Topic :: Text Processing :: Markup"
+        ],
+        "requires_python": ">=3.10",
+        "project_url": [
+          "Bug Tracker, https://github.com/yaml/pyyaml/issues",
+          "CI, https://github.com/yaml/pyyaml/actions",
+          "Documentation, https://pyyaml.org/wiki/PyYAMLDocumentation",
+          "Mailing lists, http://lists.sourceforge.net/lists/listinfo/yaml-core",
+          "Source Code, https://github.com/yaml/pyyaml"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl",
+        "archive_info": {
+          "hash": "sha256=7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+          "hashes": {
+            "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f"
+          }
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "certifi",
+        "version": "2026.11.20",
+        "dynamic": [
+          "author",
+          "author-email",
+          "classifier",
+          "description",
+          "home-page",
+          "license",
+          "license-file",
+          "project-url",
+          "requires-python",
+          "summary"
+        ],
+        "summary": "Python package for providing Mozilla's CA Bundle.",
+        "description": "Certifi: Python SSL Certificates\n================================\n\nCertifi provides Mozilla's carefully curated collection of Root Certificates for\nvalidating the trustworthiness of SSL certificates while verifying the identity\nof TLS hosts. It has been extracted from the `Requests`_ project.\n\nInstallation\n------------\n\n``certifi`` is available on PyPI. Simply install it with ``pip``::\n\n    $ pip install certifi\n\nUsage\n-----\n\nTo reference the installed certificate authority (CA) bundle, you can use the\nbuilt-in function::\n\n    >>> import certifi\n\n    >>> certifi.where()\n    '/usr/local/lib/python3.7/site-packages/certifi/cacert.pem'\n\nOr from the command line::\n\n    $ python -m certifi\n    /usr/local/lib/python3.7/site-packages/certifi/cacert.pem\n\nEnjoy!\n\n.. _`Requests`: https://requests.readthedocs.io/en/latest/\n\nAddition/Removal of Certificates\n--------------------------------\n\nCertifi does not support any addition/removal or other modification of the\nCA trust store content. This project is intended to provide a reliable and\nhighly portable root of trust to python deployments. Look to upstream projects\nfor methods to use alternate trust.\n",
+        "home_page": "https://github.com/certifi/python-certifi",
+        "author": "Kenneth Reitz",
+        "author_email": "me@kennethreitz.com",
+        "license": "MPL-2.0",
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Developers",
+          "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)",
+          "Natural Language :: English",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3 :: Only",
+          "Programming Language :: Python :: 3.7",
+          "Programming Language :: Python :: 3.8",
+          "Programming Language :: Python :: 3.9",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: 3.15"
+        ],
+        "requires_python": ">=3.7",
+        "project_url": [
+          "Source, https://github.com/certifi/python-certifi"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/67/92/6db11254f4009dd980e17473a0ee4a4b54945df4d8346af4bef8999ab85a/charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+        "archive_info": {
+          "hash": "sha256=e5e4785d8a0adeadfbdf75f4efc357911842674651cbafd7e97f69b11ec3cbc6",
+          "hashes": {
+            "sha256": "e5e4785d8a0adeadfbdf75f4efc357911842674651cbafd7e97f69b11ec3cbc6"
+          }
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "charset-normalizer",
+        "version": "3.5.3",
+        "dynamic": [
+          "license-file"
+        ],
+        "summary": "The Real First Universal Charset Detector. Open, modern and actively maintained alternative to Chardet.",
+        "description": "<h1 align=\"center\">Charset Detection, for Everyone 👋</h1>\n\n<p align=\"center\">\n  <sup>What I want is to get readable text, the best I can.</sup><br>\n  <a href=\"https://pypi.org/project/charset-normalizer\">\n    <img src=\"https://img.shields.io/pypi/pyversions/charset_normalizer.svg?orange=blue\" />\n  </a>\n  <a href=\"https://pepy.tech/project/charset-normalizer/\">\n    <img alt=\"Download Count Total\" src=\"https://static.pepy.tech/personalized-badge/charset-normalizer?period=monthly&units=ABBREVIATION&left_color=GREY&right_color=RED&left_text=downloads%2Fmonth\" />\n  </a>\n  <a href=\"https://bestpractices.coreinfrastructure.org/projects/7297\">\n    <img src=\"https://bestpractices.coreinfrastructure.org/projects/7297/badge\">\n  </a>\n</p>\n<p align=\"center\">\n  <sup><i>In other language (unofficial port - by the community)</i></sup><br>\n  <a href=\"https://github.com/nickspring/charset-normalizer-rs\">\n   <img alt=\"Static Badge\" src=\"https://img.shields.io/badge/Rust-red\">\n  </a>\n</p>\n\n> All IANA character set names for which the Python core library provides codecs are supported.\n> You can also register your own set of codecs, and yes, it would work as-is.\n\nThis project offers you an alternative to **Universal Charset Encoding Detector**, also known as **Chardet**.\n\n| Feature                                          | [Chardet](https://github.com/chardet/chardet) |                                       Charset Normalizer                                        |\n|--------------------------------------------------|:---------------------------------------------:|:-----------------------------------------------------------------------------------------------:|\n| `Fast`                                           |                       ✅                       |                                                ✅                                                |\n| `Full-payload candidate validation`<br>`UnicodeDecodeError Safety`              |                       ❌                       |                                                ✅                                                |\n| `Universal`                                  |                       ❌  [^1]                    |                                                ✅                                                |\n| `License`                                        | _0BSD_<br>[_disputed_](https://github.com/chardet/chardet/issues/327) |                                               MIT                                               |\n| `Native Python`                                  |                       ✅                       |                                                ✅                                                |\n| `Detect spoken language`                         |                       ✅                       |                                                ✅                                                |\n| `Whl Size`                                       |                   ~1500 kB                    |                                             ~250 kB                                             |\n| `Supported Encoding`                             |                      99                       | [99](https://charset-normalizer.readthedocs.io/en/latest/user/support.html#supported-encodings) |\n| `Can register custom encoding`                   |                       ❌                       |                                                ✅                                                |\n\n<p align=\"center\">\n<img src=\"https://i.imgflip.com/373iay.gif\" alt=\"Reading Normalized Text\" width=\"226\"/><img src=\"https://media.tenor.com/images/c0180f70732a18b4965448d33adba3d0/tenor.gif\" alt=\"Cat Reading Text\" width=\"200\"/>\n</p>\n\n[^1]: Usage of specific code or data per encoding. Not a generalist approach.\n\n## ⚡ Performance\n\nThis package is faster than Chardet.\n\n| Package            | Accuracy | Mean per file (ms) |\n|--------------------|:--------:|:------------------:|\n| chardet            |  100 %   |     0.4 ms[^2]     |\n| charset-normalizer |   98 %   |       0.4 ms       |\n\n| Package            | 99th percentile | 95th percentile | 50th percentile |\n|--------------------|:---------------:|:---------------:|:---------------:|\n| chardet            |   2.7 ms    |     1.0 ms      |     0.2 ms      |\n| charset-normalizer |     1.9 ms      |     0.9 ms      |     0.2 ms      |\n\n_updated as of November 2026 using CPython 3.12, Charset-Normalizer 3.5.3, and Chardet 7.7 inside a (libc Debian) container. The host CPU is a 13th gen Intel mobile CPU. We'll no longer update regularly those since the sub-ms changes aren't meaningful to anyone anymore._\n\n> Stats are generated using 477 files using default parameters. More details on used files, see GHA workflows.\n> And yes, these results might change at any time. The dataset can be updated to include more files.\n> The actual delays heavily depends on your CPU capabilities. The factors should remain the same.\n> Chardet reports higher accuracy on its own benchmark. Chardet used our 477-file\n> corpus when developing its early 7.x model weights. Charset-normalizer scores\n> candidate decodings using noise heuristics and language letter frequencies.\n\n[^2]: Chardet does not feed the complete body but rather a limited part of it, because the algorithm doesn't scale properly with larger samples. Internal hard limits can't be bypassed even with max_bytes set to full size. Each internal steps have an arbitrary cap that can't be configured.\n\n## ✨ Installation\n\nUsing pip:\n\n```sh\npip install charset-normalizer -U\n```\n\n## 🚀 Basic Usage\n\n### CLI\nThis package comes with a CLI.\n\n```\nusage: normalizer [-h] [-v] [-a] [-n] [-m] [-r] [-f] [-t THRESHOLD]\n                  file [file ...]\n\nThe Real First Universal Charset Detector. Discover originating encoding used\non text file. Normalize text to unicode.\n\npositional arguments:\n  files                 File(s) to be analysed\n\noptional arguments:\n  -h, --help            show this help message and exit\n  -v, --verbose         Display complementary information about file if any.\n                        Stdout will contain logs about the detection process.\n  -a, --with-alternative\n                        Output complementary possibilities if any. Top-level\n                        JSON WILL be a list.\n  -n, --normalize       Permit to normalize input file. If not set, program\n                        does not write anything.\n  -m, --minimal         Only output the charset detected to STDOUT. Disabling\n                        JSON output.\n  -r, --replace         Replace file when trying to normalize it instead of\n                        creating a new one.\n  -f, --force           Replace file without asking if you are sure, use this\n                        flag with caution.\n  -t THRESHOLD, --threshold THRESHOLD\n                        Define a custom maximum amount of chaos allowed in\n                        decoded content. 0. <= chaos <= 1.\n  --version             Show version information and exit.\n```\n\n```bash\nnormalizer ./data/sample.1.fr.srt\n```\n\nor\n\n```bash\npython -m charset_normalizer ./data/sample.1.fr.srt\n```\n\n🎉 Since version 1.4.0 the CLI produce easily usable stdout result in JSON format.\n\n```json\n{\n    \"path\": \"/home/default/projects/charset_normalizer/data/sample.1.fr.srt\",\n    \"encoding\": \"cp1252\",\n    \"encoding_aliases\": [\n        \"1252\",\n        \"windows_1252\"\n    ],\n    \"alternative_encodings\": [\n        \"cp1254\",\n        \"cp1256\",\n        \"cp1258\",\n        \"iso8859_14\",\n        \"iso8859_15\",\n        \"iso8859_16\",\n        \"iso8859_3\",\n        \"iso8859_9\",\n        \"latin_1\",\n        \"mbcs\"\n    ],\n    \"language\": \"French\",\n    \"alphabets\": [\n        \"Basic Latin\",\n        \"Latin-1 Supplement\"\n    ],\n    \"has_sig_or_bom\": false,\n    \"chaos\": 0.149,\n    \"coherence\": 97.152,\n    \"unicode_path\": null,\n    \"is_preferred\": true\n}\n```\n\n### Python\n\n*Just print out normalized text*\n\n```python\nfrom charset_normalizer import from_path\n\nresults = from_path('./my_subtitle.srt')\n\nprint(str(results.best()))\n```\n\n*Upgrade your code without effort*\n\n```python\nfrom charset_normalizer import detect\n```\n\nThe above code will behave the same as **chardet**. We ensure that we offer the best (reasonable) BC result possible.\n\nSee the docs for advanced usage : [readthedocs.io](https://charset-normalizer.readthedocs.io/en/latest/)\n\n## 😇 Why\n\nWhen I started using Chardet, I noticed that it was not suited to my expectations, and I wanted to propose a\nreliable alternative using a completely different method. Also! I never back down on a good challenge!\n\nIn a way, **I'm brute forcing text decoding.** How cool is that ? 😎\n\nDon't confuse package **ftfy** with charset-normalizer or chardet. ftfy goal is to repair Unicode string whereas charset-normalizer to convert raw file in unknown encoding to Unicode.\n\n## 🍰 How\n\n  - Discard all charset encoding table that could not fit the binary content.\n  - Measure noise, or the mess once opened (by chunks) with a corresponding charset encoding.\n  - Extract matches with the lowest mess detected.\n  - Additionally, we measure coherence / probe for a language.\n\n**Wait a minute**, what is noise/mess and coherence according to **YOU ?**\n\n*Noise :* I opened hundred of text files, **written by humans**, with the wrong encoding table. **I observed**, then\n**I established** some ground rules about **what is obvious** when **it seems like** a mess (aka. defining noise in rendered text).\n I know that my interpretation of what is noise is probably incomplete, feel free to contribute in order to\n improve or rewrite it.\n\n*Coherence :* For each language there is on earth, we have computed ranked letter appearance occurrences (the best we can). So I thought\nthat intel is worth something here. So I use those records against decoded text to check if I can detect intelligent design.\n\n## ⚡ Known limitations\n\n  - Language detection is unreliable when text contains two or more languages sharing identical letters. (eg. HTML (english tags) + Turkish content (Sharing Latin characters))\n  - Every charset detector heavily depends on sufficient content. In common cases, do not bother run detection on very tiny content.\n\n## ⚠️ About Python EOLs\n\n**If you are running:**\n\n- Python >=2.7,<3.5: Unsupported\n- Python 3.5: charset-normalizer < 2.1\n- Python 3.6: charset-normalizer < 3.1\n\nUpgrade your Python interpreter as soon as possible.\n\n## 👤 Contributing\n\nContributions, issues and feature requests are very much welcome.<br />\nFeel free to check [issues page](https://github.com/ousret/charset_normalizer/issues) if you want to contribute.\n\n## 📝 License\n\nCopyright © [Ahmed TAHRI @Ousret](https://github.com/Ousret).<br />\nThis project is [MIT](https://github.com/Ousret/charset_normalizer/blob/master/LICENSE) licensed.\n\nCharacters frequencies used in this project © 2012 [Denny Vrandečić](http://simia.net/letters/)\n\n## 💼 For Enterprise\n\nProfessional support for charset-normalizer is available as part of the [Tidelift\nSubscription][1]. Tidelift gives software development teams a single source for\npurchasing and maintaining their software, with professional grade assurances\nfrom the experts who know it best, while seamlessly integrating with existing\ntools.\n\n[1]: https://tidelift.com/subscription/pkg/pypi-charset-normalizer?utm_source=pypi-charset-normalizer&utm_medium=readme\n\n[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/7297/badge)](https://www.bestpractices.dev/projects/7297)\n\n# Changelog\nAll notable changes to charset-normalizer will be documented in this file. This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).\nThe format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).\n\n## [3.5.3](https://github.com/Ousret/charset_normalizer/compare/3.5.2...3.5.3) (2026-11-23)\n\n### Changed\n\n- Faster noise scoring in both the pure-Python and Cython implementations by reusing\n  Unicode character properties. The Cython extensions also speed up language ranking\n  and checks for suspicious transitions between Unicode blocks.\n- Reduced detection overhead by skipping redundant UTF-8 sample alignment checks and\n  repeated logging checks when tracing is disabled.\n- Raised the setuptools upper bound to `<84.3`, allowing source builds with setuptools\n  84.1 and 84.2. (#828)\n\n### Fixed\n\n- Fixed detection of registered multibyte codecs when a sample boundary splits a character.\n  The detector now strictly decodes the full input with the custom codec before sampling\n  the resulting text.\n- Kept single-byte candidates in consideration when a Chinese, Japanese or Korean\n  decoding has measurable noise and no matching language.\n- Recognized ASCII information separators (`0x1C` through `0x1F`) as whitespace when\n  scoring text, including record-separated JSON. (#821)\n- Removed the leading GB18030 signature from lazily decoded matches on large inputs. (#820)\n- Fixed UTF-7 text with a signature being misidentified as ASCII when a sample\n  started in the middle of a long encoded sequence. (#839)\n- Fixed language detection returning names such as `English—` when only an alternative\n  language profile met the coherence threshold. (#823)\n- `CharsetMatch.output()` now updates a UTF-8 declaration when transcoding to another\n  encoding and preserves the last successful output if a later conversion fails. (#819, #814)\n- The legacy `detect()` function now reports `ISO-8859-1` for Latin-1 by default. (#813)\n- Both `python -m charset_normalizer` and `python -m charset_normalizer.cli` now\n  propagate the CLI exit status. (#817)\n- CLI JSON output with `--with-alternative` now always uses a top-level array,\n  including for a single result or a file with no match. (#822)\n- `normalizer --normalize` now appends the detected encoding to extensionless\n  filenames when creating a copy (for example, `README` becomes `README.cp1252`). (#838)\n- Excluded Python 3.16's `utf_7_imap` mailbox codec from detection to prevent\n  errors when probing unrelated encodings. (#825)\n\n## [3.5.2](https://github.com/Ousret/charset_normalizer/compare/3.5.1...3.5.2) (2026-09-29)\n\n### Changed\n\n- Raised the Cython upper bound to `<3.4` for native builds. The bound remains `<3.3` for\n  `abi3` builds to preserve compatibility with the Python 3.7 Limited API.\n\n### Fixed\n\n- Valid UTF-8 Chinese JSON incorrectly detected as PTCP154 due to excessive noise penalties\n  for uncommon CJK characters. (#796)\n- Supported encodings without aliases failing name resolution or being ignored in charset\n  declarations. (#800)\n\n## [3.5.1](https://github.com/Ousret/charset_normalizer/compare/3.5.0...3.5.1) (2026-08-15)\n\n### Changed\n- Raised upper bound of setuptools to v84 (#794)\n- Cache performance access optimization for our CharInfo struct (prebuilt only).\n\n### Fixed\n- No longer decoding large content when the noise detector output give a high entropy.\n  Only impacted large content input >1M bytes.\n\n## [3.5.0](https://github.com/Ousret/charset_normalizer/compare/3.4.9...3.5.0) (2026-08-12)\n\n### Added\n- Explicit support for Python 3.15\n\n### Fixed\n- Comparing a CharsetMatch to a non-alias encoding strings (#773)\n- Return 0.0 CharsetMatch.multi_byte_usage for empty payloads instead of crashing (#774)\n- A file with both a charset declaration and BOM/SIG did not verify first the BOM/SIG charset.\n- iso2022* cases misdetected due to a flaw in our multibyte chunking logic.\n\n### Changed\n- Replaced the optional mypyc build with Cython extensions while retaining the\n  pure Python fallback. The previous engine (mypyc) started to hit rough limit around\n  the optimization of our noise/coherence detector while Cython allows us to\n  steer the engine toward the right generated optimized sources.\n  This change SHOULD not impact bundler (e.g. Pyinstaller) as the module are\n  immediately discoverable (i.e. not hidden import like mypyc did).\n  Moreover, a long wished distribution is the abi3 wheels, this will allow us\n  to no longer rush each year when a new Python interpreter is released.\n  We still distribute the interpreter specific wheels for faster performance.\n- Applied micro-optimization on several utils.\n- CharsetMatches no longer sort on each match insertion.\n\n### Misc\n- Removed an old performance optimization attempt in apy.py (success_fast_tracked+payload_result_cache).\n\n## [3.4.9](https://github.com/Ousret/charset_normalizer/compare/3.4.8...3.4.9) (2026-07-07)\n\n### Fixed\n- Regression in our fallback path leading to a decode error. (#771)\n  We've yanked 3.4.8 as a result of that bug.\n\n## [3.4.8](https://github.com/Ousret/charset_normalizer/compare/3.4.7...3.4.8) (2026-07-06)\n\n### Fixed\n- Wall import time due to cascade codec imports for our multibyte first sort of iana supported codecs (#742)\n- Unnecessary json import at runtime (#753)\n- Inverse capitalization not seen by noise detector (#731)\n\n### Changed\n- No longer holding a global cache for our noise / coherence measurements. Relax RSS memory usage.\n- Micro-optimizations in our noise / coherence measurements.\n- No longer using regex search by default for our preemptive charset mark algorithm.\n- Raised upperbound of setuptools to v83.\n- Raised upperbound of mypy(c) to v2.1.\n\n### Removed\n- Redundant UTF7 BOM marker (#730)\n\n## [3.4.7](https://github.com/Ousret/charset_normalizer/compare/3.4.6...3.4.7) (2026-04-02)\n\n### Changed\n- Pre-built optimized version using mypy[c] v1.20.\n- Relax `setuptools` constraint to `setuptools>=68,<82.1`.\n\n### Fixed\n- Correctly remove SIG remnant in utf-7 decoded string. (#718) (#716)\n\n## [3.4.6](https://github.com/Ousret/charset_normalizer/compare/3.4.5...3.4.6) (2026-03-15)\n\n### Changed\n- Flattened the logic in `charset_normalizer.md` for higher performance. Removed `eligible(..)` and `feed(...)`\n  in favor of `feed_info(...)`.\n- Raised upper bound for mypy[c] to 1.20, for our optimized version.\n- Updated `UNICODE_RANGES_COMBINED` using Unicode blocks v17.\n\n### Fixed\n- Edge case where noise difference between two candidates can be almost insignificant. (#672)\n- CLI `--normalize` writing to wrong path when passing multiple files in. (#702)\n\n### Misc\n- Freethreaded pre-built wheels now shipped in PyPI starting with 3.14t. (#616)\n\n## [3.4.5](https://github.com/Ousret/charset_normalizer/compare/3.4.4...3.4.5) (2026-03-06)\n\n### Changed\n- Update `setuptools` constraint to `setuptools>=68,<=82`.\n- Raised upper bound of mypyc for the optional pre-built extension to v1.19.1\n\n### Fixed\n- Add explicit link to lib math in our optimized build. (#692)\n- Logger level not restored correctly for empty byte sequences. (#701)\n- TypeError when passing bytearray to from_bytes. (#703)\n\n### Misc\n- Applied safe micro-optimizations in both our noise detector and language detector.\n- Rewrote the `query_yes_no` function (inside CLI) to avoid using ambiguous licensed code.\n- Added `cd.py` submodule into mypyc optional compilation to reduce further the performance impact.\n\n## [3.4.4](https://github.com/Ousret/charset_normalizer/compare/3.4.2...3.4.4) (2025-10-13)\n\n### Changed\n- Bound `setuptools` to a specific constraint `setuptools>=68,<=81`.\n- Raised upper bound of mypyc for the optional pre-built extension to v1.18.2\n\n### Removed\n- `setuptools-scm` as a build dependency.\n\n### Misc\n- Enforced hashes in `dev-requirements.txt` and created `ci-requirements.txt` for security purposes.\n- Additional pre-built wheels for riscv64, s390x, and armv7l architectures.\n- Restore ` multiple.intoto.jsonl` in GitHub releases in addition to individual attestation file per wheel.\n\n## [3.4.3](https://github.com/Ousret/charset_normalizer/compare/3.4.2...3.4.3) (2025-08-09)\n\n### Changed\n- mypy(c) is no longer a required dependency at build time if `CHARSET_NORMALIZER_USE_MYPYC` isn't set to `1`. (#595) (#583)\n- automatically lower confidence on small bytes samples that are not Unicode in `detect` output legacy function. (#391)\n\n### Added\n- Custom build backend to overcome inability to mark mypy as an optional dependency in the build phase.\n- Support for Python 3.14\n\n### Fixed\n- sdist archive contained useless directories.\n- automatically fallback on valid UTF-16 or UTF-32 even if the md says it's noisy. (#633)\n\n### Misc\n- SBOM are automatically published to the relevant GitHub release to comply with regulatory changes.\n  Each published wheel comes with its SBOM. We choose CycloneDX as the format.\n- Prebuilt optimized wheel are no longer distributed by default for CPython 3.7 due to a change in cibuildwheel.\n\n## [3.4.2](https://github.com/Ousret/charset_normalizer/compare/3.4.1...3.4.2) (2025-05-02)\n\n### Fixed\n- Addressed the DeprecationWarning in our CLI regarding `argparse.FileType` by backporting the target class into the package. (#591)\n- Improved the overall reliability of the detector with CJK Ideographs. (#605) (#587)\n\n### Changed\n- Optional mypyc compilation upgraded to version 1.15 for Python >= 3.8\n\n## [3.4.1](https://github.com/Ousret/charset_normalizer/compare/3.4.0...3.4.1) (2024-12-24)\n\n### Changed\n- Project metadata are now stored using `pyproject.toml` instead of `setup.cfg` using setuptools as the build backend.\n- Enforce annotation delayed loading for a simpler and consistent types in the project.\n- Optional mypyc compilation upgraded to version 1.14 for Python >= 3.8\n\n### Added\n- pre-commit configuration.\n- noxfile.\n\n### Removed\n- `build-requirements.txt` as per using `pyproject.toml` native build configuration.\n- `bin/integration.py` and `bin/serve.py` in favor of downstream integration test (see noxfile).\n- `setup.cfg` in favor of `pyproject.toml` metadata configuration.\n- Unused `utils.range_scan` function.\n\n### Fixed\n- Converting content to Unicode bytes may insert `utf_8` instead of preferred `utf-8`. (#572)\n- Deprecation warning \"'count' is passed as positional argument\" when converting to Unicode bytes on Python 3.13+\n\n## [3.4.0](https://github.com/Ousret/charset_normalizer/compare/3.3.2...3.4.0) (2024-10-08)\n\n### Added\n- Argument `--no-preemptive` in the CLI to prevent the detector to search for hints.\n- Support for Python 3.13 (#512)\n\n### Fixed\n- Relax the TypeError exception thrown when trying to compare a CharsetMatch with anything else than a CharsetMatch.\n- Improved the general reliability of the detector based on user feedbacks. (#520) (#509) (#498) (#407) (#537)\n- Declared charset in content (preemptive detection) not changed when converting to utf-8 bytes. (#381)\n\n## [3.3.2](https://github.com/Ousret/charset_normalizer/compare/3.3.1...3.3.2) (2023-10-31)\n\n### Fixed\n- Unintentional memory usage regression when using large payload that match several encoding (#376)\n- Regression on some detection case showcased in the documentation (#371)\n\n### Added\n- Noise (md) probe that identify malformed arabic representation due to the presence of letters in isolated form (credit to my wife)\n\n## [3.3.1](https://github.com/Ousret/charset_normalizer/compare/3.3.0...3.3.1) (2023-10-22)\n\n### Changed\n- Optional mypyc compilation upgraded to version 1.6.1 for Python >= 3.8\n- Improved the general detection reliability based on reports from the community\n\n## [3.3.0](https://github.com/Ousret/charset_normalizer/compare/3.2.0...3.3.0) (2023-09-30)\n\n### Added\n- Allow to execute the CLI (e.g. normalizer) through `python -m charset_normalizer.cli` or `python -m charset_normalizer`\n- Support for 9 forgotten encoding that are supported by Python but unlisted in `encoding.aliases` as they have no alias (#323)\n\n### Removed\n- (internal) Redundant utils.is_ascii function and unused function is_private_use_only\n- (internal) charset_normalizer.assets is moved inside charset_normalizer.constant\n\n### Changed\n- (internal) Unicode code blocks in constants are updated using the latest v15.0.0 definition to improve detection\n- Optional mypyc compilation upgraded to version 1.5.1 for Python >= 3.8\n\n### Fixed\n- Unable to properly sort CharsetMatch when both chaos/noise and coherence were close due to an unreachable condition in \\_\\_lt\\_\\_ (#350)\n\n## [3.2.0](https://github.com/Ousret/charset_normalizer/compare/3.1.0...3.2.0) (2023-06-07)\n\n### Changed\n- Typehint for function `from_path` no longer enforce `PathLike` as its first argument\n- Minor improvement over the global detection reliability\n\n### Added\n- Introduce function `is_binary` that relies on main capabilities, and optimized to detect binaries\n- Propagate `enable_fallback` argument throughout `from_bytes`, `from_path`, and `from_fp` that allow a deeper control over the detection (default True)\n- Explicit support for Python 3.12\n\n### Fixed\n- Edge case detection failure where a file would contain 'very-long' camel cased word (Issue #289)\n\n## [3.1.0](https://github.com/Ousret/charset_normalizer/compare/3.0.1...3.1.0) (2023-03-06)\n\n### Added\n- Argument `should_rename_legacy` for legacy function `detect` and disregard any new arguments without errors (PR #262)\n\n### Removed\n- Support for Python 3.6 (PR #260)\n\n### Changed\n- Optional speedup provided by mypy/c 1.0.1\n\n## [3.0.1](https://github.com/Ousret/charset_normalizer/compare/3.0.0...3.0.1) (2022-11-18)\n\n### Fixed\n- Multi-bytes cutter/chunk generator did not always cut correctly (PR #233)\n\n### Changed\n- Speedup provided by mypy/c 0.990 on Python >= 3.7\n\n## [3.0.0](https://github.com/Ousret/charset_normalizer/compare/2.1.1...3.0.0) (2022-10-20)\n\n### Added\n- Extend the capability of explain=True when cp_isolation contains at most two entries (min one), will log in details of the Mess-detector results\n- Support for alternative language frequency set in charset_normalizer.assets.FREQUENCIES\n- Add parameter `language_threshold` in `from_bytes`, `from_path` and `from_fp` to adjust the minimum expected coherence ratio\n- `normalizer --version` now specify if current version provide extra speedup (meaning mypyc compilation whl)\n\n### Changed\n- Build with static metadata using 'build' frontend\n- Make the language detection stricter\n- Optional: Module `md.py` can be compiled using Mypyc to provide an extra speedup up to 4x faster than v2.1\n\n### Fixed\n- CLI with opt --normalize fail when using full path for files\n- TooManyAccentuatedPlugin induce false positive on the mess detection when too few alpha character have been fed to it\n- Sphinx warnings when generating the documentation\n\n### Removed\n- Coherence detector no longer return 'Simple English' instead return 'English'\n- Coherence detector no longer return 'Classical Chinese' instead return 'Chinese'\n- Breaking: Method `first()` and `best()` from CharsetMatch\n- UTF-7 will no longer appear as \"detected\" without a recognized SIG/mark (is unreliable/conflict with ASCII)\n- Breaking: Class aliases CharsetDetector, CharsetDoctor, CharsetNormalizerMatch and CharsetNormalizerMatches\n- Breaking: Top-level function `normalize`\n- Breaking: Properties `chaos_secondary_pass`, `coherence_non_latin` and `w_counter` from CharsetMatch\n- Support for the backport `unicodedata2`\n\n## [3.0.0rc1](https://github.com/Ousret/charset_normalizer/compare/3.0.0b2...3.0.0rc1) (2022-10-18)\n\n### Added\n- Extend the capability of explain=True when cp_isolation contains at most two entries (min one), will log in details of the Mess-detector results\n- Support for alternative language frequency set in charset_normalizer.assets.FREQUENCIES\n- Add parameter `language_threshold` in `from_bytes`, `from_path` and `from_fp` to adjust the minimum expected coherence ratio\n\n### Changed\n- Build with static metadata using 'build' frontend\n- Make the language detection stricter\n\n### Fixed\n- CLI with opt --normalize fail when using full path for files\n- TooManyAccentuatedPlugin induce false positive on the mess detection when too few alpha character have been fed to it\n\n### Removed\n- Coherence detector no longer return 'Simple English' instead return 'English'\n- Coherence detector no longer return 'Classical Chinese' instead return 'Chinese'\n\n## [3.0.0b2](https://github.com/Ousret/charset_normalizer/compare/3.0.0b1...3.0.0b2) (2022-08-21)\n\n### Added\n- `normalizer --version` now specify if current version provide extra speedup (meaning mypyc compilation whl)\n\n### Removed\n- Breaking: Method `first()` and `best()` from CharsetMatch\n- UTF-7 will no longer appear as \"detected\" without a recognized SIG/mark (is unreliable/conflict with ASCII)\n\n### Fixed\n- Sphinx warnings when generating the documentation\n\n## [3.0.0b1](https://github.com/Ousret/charset_normalizer/compare/2.1.0...3.0.0b1) (2022-08-15)\n\n### Changed\n- Optional: Module `md.py` can be compiled using Mypyc to provide an extra speedup up to 4x faster than v2.1\n\n### Removed\n- Breaking: Class aliases CharsetDetector, CharsetDoctor, CharsetNormalizerMatch and CharsetNormalizerMatches\n- Breaking: Top-level function `normalize`\n- Breaking: Properties `chaos_secondary_pass`, `coherence_non_latin` and `w_counter` from CharsetMatch\n- Support for the backport `unicodedata2`\n\n## [2.1.1](https://github.com/Ousret/charset_normalizer/compare/2.1.0...2.1.1) (2022-08-19)\n\n### Deprecated\n- Function `normalize` scheduled for removal in 3.0\n\n### Changed\n- Removed useless call to decode in fn is_unprintable (#206)\n\n### Fixed\n- Third-party library (i18n xgettext) crashing not recognizing utf_8 (PEP 263) with underscore from [@aleksandernovikov](https://github.com/aleksandernovikov) (#204)\n\n## [2.1.0](https://github.com/Ousret/charset_normalizer/compare/2.0.12...2.1.0) (2022-06-19)\n\n### Added\n- Output the Unicode table version when running the CLI with `--version` (PR #194)\n\n### Changed\n- Reuse decoded buffer for single byte character sets from [@nijel](https://github.com/nijel) (PR #175)\n- Fixing some performance bottlenecks from [@deedy5](https://github.com/deedy5) (PR #183)\n\n### Fixed\n- Workaround potential bug in cpython with Zero Width No-Break Space located in Arabic Presentation Forms-B, Unicode 1.1 not acknowledged as space (PR #175)\n- CLI default threshold aligned with the API threshold from [@oleksandr-kuzmenko](https://github.com/oleksandr-kuzmenko) (PR #181)\n\n### Removed\n- Support for Python 3.5 (PR #192)\n\n### Deprecated\n- Use of backport unicodedata from `unicodedata2` as Python is quickly catching up, scheduled for removal in 3.0 (PR #194)\n\n## [2.0.12](https://github.com/Ousret/charset_normalizer/compare/2.0.11...2.0.12) (2022-02-12)\n\n### Fixed\n- ASCII miss-detection on rare cases (PR #170)\n\n## [2.0.11](https://github.com/Ousret/charset_normalizer/compare/2.0.10...2.0.11) (2022-01-30)\n\n### Added\n- Explicit support for Python 3.11 (PR #164)\n\n### Changed\n- The logging behavior have been completely reviewed, now using only TRACE and DEBUG levels (PR #163 #165)\n\n## [2.0.10](https://github.com/Ousret/charset_normalizer/compare/2.0.9...2.0.10) (2022-01-04)\n\n### Fixed\n- Fallback match entries might lead to UnicodeDecodeError for large bytes sequence (PR #154)\n\n### Changed\n- Skipping the language-detection (CD) on ASCII (PR #155)\n\n## [2.0.9](https://github.com/Ousret/charset_normalizer/compare/2.0.8...2.0.9) (2021-12-03)\n\n### Changed\n- Moderating the logging impact (since 2.0.8) for specific environments (PR #147)\n\n### Fixed\n- Wrong logging level applied when setting kwarg `explain` to True (PR #146)\n\n## [2.0.8](https://github.com/Ousret/charset_normalizer/compare/2.0.7...2.0.8) (2021-11-24)\n### Changed\n- Improvement over Vietnamese detection (PR #126)\n- MD improvement on trailing data and long foreign (non-pure latin) data (PR #124)\n- Efficiency improvements in cd/alphabet_languages from [@adbar](https://github.com/adbar) (PR #122)\n- call sum() without an intermediary list following PEP 289 recommendations from [@adbar](https://github.com/adbar) (PR #129)\n- Code style as refactored by Sourcery-AI (PR #131)\n- Minor adjustment on the MD around european words (PR #133)\n- Remove and replace SRTs from assets / tests (PR #139)\n- Initialize the library logger with a `NullHandler` by default from [@nmaynes](https://github.com/nmaynes) (PR #135)\n- Setting kwarg `explain` to True will add provisionally (bounded to function lifespan) a specific stream handler (PR #135)\n\n### Fixed\n- Fix large (misleading) sequence giving UnicodeDecodeError (PR #137)\n- Avoid using too insignificant chunk (PR #137)\n\n### Added\n- Add and expose function `set_logging_handler` to configure a specific StreamHandler from [@nmaynes](https://github.com/nmaynes) (PR #135)\n- Add `CHANGELOG.md` entries, format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) (PR #141)\n\n## [2.0.7](https://github.com/Ousret/charset_normalizer/compare/2.0.6...2.0.7) (2021-10-11)\n### Added\n- Add support for Kazakh (Cyrillic) language detection (PR #109)\n\n### Changed\n- Further, improve inferring the language from a given single-byte code page (PR #112)\n- Vainly trying to leverage PEP263 when PEP3120 is not supported (PR #116)\n- Refactoring for potential performance improvements in loops from [@adbar](https://github.com/adbar) (PR #113)\n- Various detection improvement (MD+CD) (PR #117)\n\n### Removed\n- Remove redundant logging entry about detected language(s) (PR #115)\n\n### Fixed\n- Fix a minor inconsistency between Python 3.5 and other versions regarding language detection (PR #117 #102)\n\n## [2.0.6](https://github.com/Ousret/charset_normalizer/compare/2.0.5...2.0.6) (2021-09-18)\n### Fixed\n- Unforeseen regression with the loss of the backward-compatibility with some older minor of Python 3.5.x (PR #100)\n- Fix CLI crash when using --minimal output in certain cases (PR #103)\n\n### Changed\n- Minor improvement to the detection efficiency (less than 1%) (PR #106 #101)\n\n## [2.0.5](https://github.com/Ousret/charset_normalizer/compare/2.0.4...2.0.5) (2021-09-14)\n### Changed\n- The project now comply with: flake8, mypy, isort and black to ensure a better overall quality (PR #81)\n- The BC-support with v1.x was improved, the old staticmethods are restored (PR #82)\n- The Unicode detection is slightly improved (PR #93)\n- Add syntax sugar \\_\\_bool\\_\\_ for results CharsetMatches list-container (PR #91)\n\n### Removed\n- The project no longer raise warning on tiny content given for detection, will be simply logged as warning instead (PR #92)\n\n### Fixed\n- In some rare case, the chunks extractor could cut in the middle of a multi-byte character and could mislead the mess detection (PR #95)\n- Some rare 'space' characters could trip up the UnprintablePlugin/Mess detection (PR #96)\n- The MANIFEST.in was not exhaustive (PR #78)\n\n## [2.0.4](https://github.com/Ousret/charset_normalizer/compare/2.0.3...2.0.4) (2021-07-30)\n### Fixed\n- The CLI no longer raise an unexpected exception when no encoding has been found (PR #70)\n- Fix accessing the 'alphabets' property when the payload contains surrogate characters (PR #68)\n- The logger could mislead (explain=True) on detected languages and the impact of one MBCS match (PR #72)\n- Submatch factoring could be wrong in rare edge cases (PR #72)\n- Multiple files given to the CLI were ignored when publishing results to STDOUT. (After the first path) (PR #72)\n- Fix line endings from CRLF to LF for certain project files (PR #67)\n\n### Changed\n- Adjust the MD to lower the sensitivity, thus improving the global detection reliability (PR #69 #76)\n- Allow fallback on specified encoding if any (PR #71)\n\n## [2.0.3](https://github.com/Ousret/charset_normalizer/compare/2.0.2...2.0.3) (2021-07-16)\n### Changed\n- Part of the detection mechanism has been improved to be less sensitive, resulting in more accurate detection results. Especially ASCII. (PR #63)\n- According to the community wishes, the detection will fall back on ASCII or UTF-8 in a last-resort case. (PR #64)\n\n## [2.0.2](https://github.com/Ousret/charset_normalizer/compare/2.0.1...2.0.2) (2021-07-15)\n### Fixed\n- Empty/Too small JSON payload miss-detection fixed. Report from [@tseaver](https://github.com/tseaver) (PR #59)\n\n### Changed\n- Don't inject unicodedata2 into sys.modules from [@akx](https://github.com/akx) (PR #57)\n\n## [2.0.1](https://github.com/Ousret/charset_normalizer/compare/2.0.0...2.0.1) (2021-07-13)\n### Fixed\n- Make it work where there isn't a filesystem available, dropping assets frequencies.json. Report from [@sethmlarson](https://github.com/sethmlarson). (PR #55)\n- Using explain=False permanently disable the verbose output in the current runtime (PR #47)\n- One log entry (language target preemptive) was not show in logs when using explain=True (PR #47)\n- Fix undesired exception (ValueError) on getitem of instance CharsetMatches (PR #52)\n\n### Changed\n- Public function normalize default args values were not aligned with from_bytes (PR #53)\n\n### Added\n- You may now use charset aliases in cp_isolation and cp_exclusion arguments (PR #47)\n\n## [2.0.0](https://github.com/Ousret/charset_normalizer/compare/1.4.1...2.0.0) (2021-07-02)\n### Changed\n- 4x to 5 times faster than the previous 1.4.0 release. At least 2x faster than Chardet.\n- Accent has been made on UTF-8 detection, should perform rather instantaneous.\n- The backward compatibility with Chardet has been greatly improved. The legacy detect function returns an identical charset name whenever possible.\n- The detection mechanism has been slightly improved, now Turkish content is detected correctly (most of the time)\n- The program has been rewritten to ease the readability and maintainability. (+Using static typing)+\n- utf_7 detection has been reinstated.\n\n### Removed\n- This package no longer require anything when used with Python 3.5 (Dropped cached_property)\n- Removed support for these languages: Catalan, Esperanto, Kazakh, Baque, Volapük, Azeri, Galician, Nynorsk, Macedonian, and Serbocroatian.\n- The exception hook on UnicodeDecodeError has been removed.\n\n### Deprecated\n- Methods coherence_non_latin, w_counter, chaos_secondary_pass of the class CharsetMatch are now deprecated and scheduled for removal in v3.0\n\n### Fixed\n- The CLI output used the relative path of the file(s). Should be absolute.\n\n## [1.4.1](https://github.com/Ousret/charset_normalizer/compare/1.4.0...1.4.1) (2021-05-28)\n### Fixed\n- Logger configuration/usage no longer conflict with others (PR #44)\n\n## [1.4.0](https://github.com/Ousret/charset_normalizer/compare/1.3.9...1.4.0) (2021-05-21)\n### Removed\n- Using standard logging instead of using the package loguru.\n- Dropping nose test framework in favor of the maintained pytest.\n- Choose to not use dragonmapper package to help with gibberish Chinese/CJK text.\n- Require cached_property only for Python 3.5 due to constraint. Dropping for every other interpreter version.\n- Stop support for UTF-7 that does not contain a SIG.\n- Dropping PrettyTable, replaced with pure JSON output in CLI.\n\n### Fixed\n- BOM marker in a CharsetNormalizerMatch instance could be False in rare cases even if obviously present. Due to the sub-match factoring process.\n- Not searching properly for the BOM when trying utf32/16 parent codec.\n\n### Changed\n- Improving the package final size by compressing frequencies.json.\n- Huge improvement over the larges payload.\n\n### Added\n- CLI now produces JSON consumable output.\n- Return ASCII if given sequences fit. Given reasonable confidence.\n\n## [1.3.9](https://github.com/Ousret/charset_normalizer/compare/1.3.8...1.3.9) (2021-05-13)\n\n### Fixed\n- In some very rare cases, you may end up getting encode/decode errors due to a bad bytes payload (PR #40)\n\n## [1.3.8](https://github.com/Ousret/charset_normalizer/compare/1.3.7...1.3.8) (2021-05-12)\n\n### Fixed\n- Empty given payload for detection may cause an exception if trying to access the `alphabets` property. (PR #39)\n\n## [1.3.7](https://github.com/Ousret/charset_normalizer/compare/1.3.6...1.3.7) (2021-05-12)\n\n### Fixed\n- The legacy detect function should return UTF-8-SIG if sig is present in the payload. (PR #38)\n\n## [1.3.6](https://github.com/Ousret/charset_normalizer/compare/1.3.5...1.3.6) (2021-02-09)\n\n### Changed\n- Amend the previous release to allow prettytable 2.0 (PR #35)\n\n## [1.3.5](https://github.com/Ousret/charset_normalizer/compare/1.3.4...1.3.5) (2021-02-08)\n\n### Fixed\n- Fix error while using the package with a python pre-release interpreter (PR #33)\n\n### Changed\n- Dependencies refactoring, constraints revised.\n\n### Added\n- Add python 3.9 and 3.10 to the supported interpreters\n\nMIT License\n\nCopyright (c) 2025 TAHRI Ahmed R.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+        "description_content_type": "text/markdown",
+        "keywords": [
+          "encoding",
+          "charset",
+          "charset-detector",
+          "detector",
+          "normalization",
+          "unicode",
+          "chardet",
+          "detect"
+        ],
+        "author_email": "\"Ahmed R. TAHRI\" <tahri.ahmed@proton.me>",
+        "maintainer_email": "\"Ahmed R. TAHRI\" <tahri.ahmed@proton.me>",
+        "license": "MIT",
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Developers",
+          "Operating System :: OS Independent",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.7",
+          "Programming Language :: Python :: 3.8",
+          "Programming Language :: Python :: 3.9",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: 3.15",
+          "Programming Language :: Python :: 3 :: Only",
+          "Programming Language :: Python :: Implementation :: CPython",
+          "Programming Language :: Python :: Implementation :: PyPy",
+          "Programming Language :: Python :: Free Threading :: 4 - Resilient",
+          "Environment :: WebAssembly",
+          "Environment :: WebAssembly :: Emscripten",
+          "Topic :: Text Processing :: Linguistic",
+          "Topic :: Utilities",
+          "Typing :: Typed"
+        ],
+        "requires_python": ">=3.7",
+        "project_url": [
+          "Changelog, https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md",
+          "Documentation, https://charset-normalizer.readthedocs.io/",
+          "Code, https://github.com/jawah/charset_normalizer",
+          "Issue tracker, https://github.com/jawah/charset_normalizer/issues"
+        ],
+        "provides_extra": [
+          "unicode-backport"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/18/79/1b8fa1bb3568781e84c9200f951c735f3f157429f44be0495da55894d620/filetype-1.2.0-py2.py3-none-any.whl",
+        "archive_info": {
+          "hash": "sha256=7ce71b6880181241cf7ac8697a2f1eb6a8bd9b429f7ad6d27b8db9ba5f1c2d25",
+          "hashes": {
+            "sha256": "7ce71b6880181241cf7ac8697a2f1eb6a8bd9b429f7ad6d27b8db9ba5f1c2d25"
+          }
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.1",
+        "name": "filetype",
+        "version": "1.2.0",
+        "platform": [
+          "any"
+        ],
+        "summary": "Infer file type and MIME type of any file/buffer. No external dependencies.",
+        "description": "filetype.py |Build Status| |PyPI| |Pyversions| |API|\n====================================================\n\nSmall and dependency free `Python`_ package to infer file type and MIME\ntype checking the `magic numbers`_ signature of a file or buffer.\n\nThis is a Python port from `filetype`_ Go package.\n\nFeatures\n--------\n\n-  Simple and friendly API\n-  Supports a `wide range`_ of file types\n-  Provides file extension and MIME type inference\n-  File discovery by extension or MIME type\n-  File discovery by kind (image, video, audio…)\n-  `Pluggable`_: add new custom type matchers\n-  `Fast`_, even processing large files\n-  Only first 261 bytes representing the max file header is required, so\n   you can just `pass a list of bytes`_\n-  Dependency free (just Python code, no C extensions, no libmagic\n   bindings)\n-  Cross-platform file recognition\n\nInstallation\n------------\n\n::\n\n    pip install filetype\n\nAPI\n---\n\nSee `annotated API reference`_.\n\nExamples\n--------\n\nSimple file type checking\n^^^^^^^^^^^^^^^^^^^^^^^^^\n\n.. code-block:: python\n\n    import filetype\n\n    def main():\n        kind = filetype.guess('tests/fixtures/sample.jpg')\n        if kind is None:\n            print('Cannot guess file type!')\n            return\n\n        print('File extension: %s' % kind.extension)\n        print('File MIME type: %s' % kind.mime)\n\n    if __name__ == '__main__':\n        main()\n\nSupported types\n---------------\n\nImage\n^^^^^\n\n-  **dwg** - ``image/vnd.dwg``\n-  **xcf** - ``image/x-xcf``\n-  **jpg** - ``image/jpeg``\n-  **jpx** - ``image/jpx``\n-  **png** - ``image/png``\n-  **apng** - ``image/apng``\n-  **gif** - ``image/gif``\n-  **webp** - ``image/webp``\n-  **cr2** - ``image/x-canon-cr2``\n-  **tif** - ``image/tiff``\n-  **bmp** - ``image/bmp``\n-  **jxr** - ``image/vnd.ms-photo``\n-  **psd** - ``image/vnd.adobe.photoshop``\n-  **ico** - ``image/x-icon``\n-  **heic** - ``image/heic``\n-  **avif** - ``image/avif``\n\nVideo\n^^^^^\n\n-  **3gp** - ``video/3gpp``\n-  **mp4** - ``video/mp4``\n-  **m4v** - ``video/x-m4v``\n-  **mkv** - ``video/x-matroska``\n-  **webm** - ``video/webm``\n-  **mov** - ``video/quicktime``\n-  **avi** - ``video/x-msvideo``\n-  **wmv** - ``video/x-ms-wmv``\n-  **mpg** - ``video/mpeg``\n-  **flv** - ``video/x-flv``\n\nAudio\n^^^^^\n\n-  **aac** - ``audio/aac``\n-  **mid** - ``audio/midi``\n-  **mp3** - ``audio/mpeg``\n-  **m4a** - ``audio/mp4``\n-  **ogg** - ``audio/ogg``\n-  **flac** - ``audio/x-flac``\n-  **wav** - ``audio/x-wav``\n-  **amr** - ``audio/amr``\n-  **aiff** - ``audio/x-aiff``\n\nArchive\n^^^^^^^\n\n-  **br** - ``application/x-brotli``\n-  **rpm** - ``application/x-rpm``\n-  **dcm** - ``application/dicom``\n-  **epub** - ``application/epub+zip``\n-  **zip** - ``application/zip``\n-  **tar** - ``application/x-tar``\n-  **rar** - ``application/x-rar-compressed``\n-  **gz** - ``application/gzip``\n-  **bz2** - ``application/x-bzip2``\n-  **7z** - ``application/x-7z-compressed``\n-  **xz** - ``application/x-xz``\n-  **pdf** - ``application/pdf``\n-  **exe** - ``application/x-msdownload``\n-  **swf** - ``application/x-shockwave-flash``\n-  **rtf** - ``application/rtf``\n-  **eot** - ``application/octet-stream``\n-  **ps** - ``application/postscript``\n-  **sqlite** - ``application/x-sqlite3``\n-  **nes** - ``application/x-nintendo-nes-rom``\n-  **crx** - ``application/x-google-chrome-extension``\n-  **cab** - ``application/vnd.ms-cab-compressed``\n-  **deb** - ``application/x-deb``\n-  **ar** - ``application/x-unix-archive``\n-  **Z** - ``application/x-compress``\n-  **lzo** - ``application/x-lzop``\n-  **lz** - ``application/x-lzip``\n-  **lz4** - ``application/x-lz4``\n-  **zstd** - ``application/zstd``\n\nDocument\n^^^^^^^^\n\n-  **doc** - ``application/msword``\n-  **docx** - ``application/vnd.openxmlformats-officedocument.wordprocessingml.document``\n-  **odt** - ``application/vnd.oasis.opendocument.text``\n-  **xls** - ``application/vnd.ms-excel``\n-  **xlsx** - ``application/vnd.openxmlformats-officedocument.spreadsheetml.sheet``\n-  **ods** - ``application/vnd.oasis.opendocument.spreadsheet``\n-  **ppt** - ``application/vnd.ms-powerpoint``\n-  **pptx** - ``application/vnd.openxmlformats-officedocument.presentationml.presentation``\n-  **odp** - ``application/vnd.oasis.opendocument.presentation``\n\nFont\n^^^^\n\n-  **woff** - ``application/font-woff``\n-  **woff2** - ``application/font-woff``\n-  **ttf** - ``application/font-sfnt``\n-  **otf** - ``application/font-sfnt``\n\nApplication\n^^^^^^^^^^^ \n\n-  **wasm** - ``application/wasm``\n\n.. _Python: http://python.org\n.. _magic numbers: https://en.wikipedia.org/wiki/Magic_number_(programming)#Magic_numbers_in_files\n.. _filetype: https://github.com/h2non/filetype\n.. _wide range: #supported-types\n.. _Pluggable: #add-additional-file-type-matchers\n.. _Fast: #benchmarks\n.. _pass a list of bytes: #file-header\n.. _annotated API reference: https://h2non.github.io/filetype.py/\n\n.. |Build Status| image:: https://travis-ci.org/h2non/filetype.py.svg?branch=master\n   :target: https://travis-ci.org/h2non/filetype.py\n.. |PyPI| image:: https://img.shields.io/pypi/v/filetype.svg?maxAge=2592000?style=flat-square\n   :target: https://pypi.python.org/pypi/filetype\n.. |Pyversions| image:: https://img.shields.io/pypi/pyversions/filetype.svg?style=flat-square\n    :target: https://pypi.python.org/pypi/filetype\n.. |API| image:: https://img.shields.io/badge/api-docs-green.svg\n   :target: https://h2non.github.io/filetype.py\n\n\n",
+        "keywords": [
+          "file",
+          "libmagic",
+          "magic",
+          "infer",
+          "numbers",
+          "magicnumbers",
+          "discovery",
+          "mime",
+          "type",
+          "kind"
+        ],
+        "home_page": "https://github.com/h2non/filetype.py",
+        "download_url": "https://github.com/h2non/filetype.py/tarball/master",
+        "author": "Tomas Aparicio",
+        "author_email": "tomas@aparicio.me",
+        "license": "MIT",
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Environment :: Console",
+          "Environment :: Web Environment",
+          "Intended Audience :: Developers",
+          "Intended Audience :: System Administrators",
+          "License :: OSI Approved :: MIT License",
+          "Operating System :: OS Independent",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.5",
+          "Programming Language :: Python :: 3.6",
+          "Programming Language :: Python :: 3.7",
+          "Programming Language :: Python :: 3.8",
+          "Programming Language :: Python :: 3.9",
+          "Topic :: System",
+          "Topic :: System :: Filesystems",
+          "Topic :: Utilities"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl",
+        "archive_info": {
+          "hash": "sha256=31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+          "hashes": {
+            "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4"
+          }
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.5",
+        "name": "idna",
+        "version": "3.22",
+        "summary": "Internationalized Domain Names in Applications (IDNA)",
+        "description": "# Internationalized Domain Names in Applications (IDNA)\n\nSupport for [Internationalized Domain Names in Applications\n(IDNA)](https://tools.ietf.org/html/rfc5891) and [Unicode IDNA\nCompatibility Processing](https://unicode.org/reports/tr46/). It\nsupersedes the standard library's `encodings.idna`, which only\nimplements the 2003 specification, offering broader script coverage and\nlimiting domains with known security vulnerabilities.\n\n## Usage\n\nPackage may be installed from [PyPI](https://pypi.org/project/idna/) via\nthe typical methods (e.g. `python3 -m pip install idna`)\n\nFor typical usage, the `encode` and `decode` functions will take a\ndomain name argument and perform a conversion to ASCII-compatible encoding\n(known as A-labels), or to Unicode strings (known as U-labels)\nrespectively.\n\n```pycon\n>>> import idna\n>>> idna.encode('ドメイン.テスト')\nb'xn--eckwd4c7c.xn--zckzah'\n>>> print(idna.decode('xn--eckwd4c7c.xn--zckzah'))\nドメイン.テスト\n```\n\nConversions can be applied at a per-label basis using the `ulabel` or\n`alabel` functions for specialized use cases.\n\n\n### Compatibility Mapping (UTS #46)\n\nThis library provides support for [Unicode IDNA Compatibility\nProcessing](https://unicode.org/reports/tr46/) which normalizes input from\ndifferent potential ways a user may input a domain prior to performing the IDNA\nconversion operations. This functionality, known as a\n[mapping](https://tools.ietf.org/html/rfc5895), is considered by the\nspecification to be a local user-interface issue distinct from IDNA\nconversion functionality.\n\nFor example, \"Königsgäßchen\" is not a permissible label as capital letters\nare not allowed. UTS #46 will convert this into lower case prior to applying\nthe IDNA conversion.\n\n```pycon\n>>> import idna\n>>> idna.encode('Königsgäßchen')\n...\nidna.core.InvalidCodepoint: Codepoint U+004B at position 1 of 'Königsgäßchen' not allowed\n>>> idna.encode('Königsgäßchen', uts46=True)\nb'xn--knigsgchen-b4a3dun'\n>>> idna.decode('xn--knigsgchen-b4a3dun')\n'königsgäßchen'\n```\n\nWhen performing a decode operation for display purposes, `decode()`\naccepts a `display=True` argument that leaves any `xn--` label that\nfails to decode unchanged. This is useful for user interface display\nwhere a domain is in use, the A-label form can be presented when it\nis not a valid IDN.\n\n\n## Exceptions\n\nAll errors raised during conversion derive from the `idna.IDNAError`\nbase class. The more specific exceptions are:\n\n* `idna.IDNABidiError` — raised when a label contains an illegal\n  combination of left-to-right and right-to-left characters.\n* `idna.InvalidCodepoint` — raised when a label contains a codepoint\n  that is INVALID for IDNA.\n* `idna.InvalidCodepointContext` — raised when a CONTEXTO or CONTEXTJ\n  codepoint appears in a position whose contextual requirements are\n  not satisfied.\n\nExceptions carry machine-readable attributes so that applications do\nnot need to parse the message: `code` is a short, stable identifier\nfor the rule that failed (such as `disallowed_codepoint` or\n`label_too_long`); and, when the failure can be attributed to a\nparticular character, `text` (the label or domain being validated),\n`codepoint` (the offending codepoint as an integer) and `position`\nare set. \n\n\n## Command-line tool\n\nThe package supports command-line usage to convert domain names\nbetween their Unicode and ASCII-compatible forms. It can be run either\nas a module (`python3 -m idna`) or, once installed (such as with `uv\ntool` or `pipx`), via the `idna` script:\n\n```bash\n$ uv tool install idna\n$ idna xn--e1afmkfd.xn--p1ai\nпример.рф\n$ idna пример.рф\nxn--e1afmkfd.xn--p1ai\n```\n\nMode can be specified with `-e`/`--encode` or `-d`/`--decode`, otherwise\nit will be chosen automatically based on the first input. Multiple\ndomains can be supplied either as arguments or through standard input.\nUTS #46 mapping is applied by default, which lets the tool accept\ninputs that aren't strictly valid IDNA 2008 by normalising them first,\npass `--strict` to disable UTS #46.\n\nConversion failures are reported on stderr together with the\noffending input; processing continues with the remaining domains and\nthe tool exits with a non-zero status if any conversion failed.\n\n\n## Additional Notes\n\n* **Python version support**. This library supports Python 3.10 and higher.\n  As this library serves as a low-level toolkit for a variety of\n  applications, we strive to support all versions of Python that are\n  not beyond end-of-life. Free-threaded Python is also supported,\n  as the library holds no mutable global state the functions can be\n  called concurrently from multiple threads.\n\n* **Unicode version**. The IDNA and UTS #46 lookup tables are generated\n  from a specific Unicode release. Some Unicode data depends on the\n  running Python's `unicodedata` module, so on an older Python a\n  character new to Unicode may be rejected as unknown even if this\n  library knows about it.\n\n* **Emoji**. It is an occasional request to support emoji domains in\n  this library. Encoding of symbols like emoji is expressly prohibited by\n  the IDNA technical standard, and emoji domains are broadly phased\n  out across the domain industry due to associated security risks.\n\n* **Regenerating lookup tables**. The IDNA and UTS #46 functionality\n  relies upon pre-calculated lookup tables, generated using the\n  `idna-data` script in [`tools/`](tools/README.md).\n\n",
+        "description_content_type": "text/markdown",
+        "author_email": "Kim Davies <kim+pypi@gumleaf.org>",
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Developers",
+          "Intended Audience :: System Administrators",
+          "Operating System :: OS Independent",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3 :: Only",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: 3.15",
+          "Programming Language :: Python :: Implementation :: CPython",
+          "Programming Language :: Python :: Implementation :: PyPy",
+          "Topic :: Internet :: Name Service (DNS)",
+          "Topic :: Software Development :: Libraries :: Python Modules",
+          "Topic :: Utilities"
+        ],
+        "requires_dist": [
+          "ruff >= 0.16.0 ; extra == \"all\"",
+          "mypy >= 1.11.2 ; extra == \"all\"",
+          "ty >= 0.0.37 ; extra == \"all\"",
+          "pytest >= 8.3.2 ; extra == \"all\"",
+          "hypothesis >= 6.141.1 ; extra == \"all\"",
+          "coverage >= 7.10.0 ; extra == \"all\""
+        ],
+        "requires_python": ">=3.10",
+        "project_url": [
+          "Changelog, https://github.com/kjd/idna/blob/master/HISTORY.md",
+          "Issue tracker, https://github.com/kjd/idna/issues",
+          "Source, https://github.com/kjd/idna"
+        ],
+        "provides_extra": [
+          "all"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/47/d8/a29e4e3991765e7ce4ed1f7e4074fe1ba9da03e0048639734de60f9cadb9/mutagen-1.48.1-py3-none-any.whl",
+        "archive_info": {
+          "hash": "sha256=4f077fe87d3fc7fba259aa63d8c026b18382ca6a42ef37c61e16f1b1b5b82fe7",
+          "hashes": {
+            "sha256": "4f077fe87d3fc7fba259aa63d8c026b18382ca6a42ef37c61e16f1b1b5b82fe7"
+          }
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "mutagen",
+        "version": "1.48.1",
+        "dynamic": [
+          "license-file"
+        ],
+        "summary": "read and write audio tags for many formats",
+        "description": ".. image:: https://raw.githubusercontent.com/quodlibet/mutagen/main/docs/images/logo.svg\n   :align: center\n   :width: 400px\n\n|\n\nMutagen is a Python module to handle audio metadata. It supports ASF, FLAC,\nMP4, Monkey's Audio, MP3, Musepack, Ogg Opus, Ogg FLAC, Ogg Speex, Ogg Theora,\nOgg Vorbis, True Audio, WavPack, OptimFROG, and AIFF audio files. All\nversions of ID3v2 are supported, and all standard ID3v2.4 frames are parsed.\nIt can read Xing headers to accurately calculate the bitrate and length of\nMP3s. ID3 and APEv2 tags can be edited regardless of audio format. It can also\nmanipulate Ogg streams on an individual packet/page level.\n\nMutagen works with Python 3.10+ (CPython and PyPy) on Linux, Windows and macOS,\nand has no dependencies outside the Python standard library. Mutagen is licensed\nunder `the GPL version 2 or\nlater <https://spdx.org/licenses/GPL-2.0-or-later.html>`__.\n\nFor more information visit https://mutagen.readthedocs.org\n\n.. image:: https://codecov.io/gh/quodlibet/mutagen/branch/main/graph/badge.svg\n  :target: https://codecov.io/gh/quodlibet/mutagen\n",
+        "description_content_type": "text/x-rst",
+        "author_email": "Christoph Reiter <reiter.christoph@gmail.com>",
+        "classifier": [
+          "Operating System :: OS Independent",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: Implementation :: CPython",
+          "Programming Language :: Python :: Implementation :: PyPy",
+          "Topic :: Multimedia :: Sound/Audio"
+        ],
+        "requires_python": "<4,>=3.10",
+        "project_url": [
+          "Homepage, https://mutagen.readthedocs.io",
+          "Repository, https://github.com/quodlibet/mutagen"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/2a/f4/e9578fda403716a52e728896151f15013da735a05f52184eeaf2167445e0/pyrate_limiter-4.6.0-py3-none-any.whl",
+        "archive_info": {
+          "hash": "sha256=d8275519d0c8466c6fec956d804d893355afce23ffeec2b21c88b8c9930941a6",
+          "hashes": {
+            "sha256": "d8275519d0c8466c6fec956d804d893355afce23ffeec2b21c88b8c9930941a6"
+          }
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.5",
+        "name": "pyrate-limiter",
+        "version": "4.6.0",
+        "summary": "Python rate limiter with pluggable algorithms and backends",
+        "description": "<p align=\"center\">\n  <img src=\"https://raw.githubusercontent.com/vutran1710/PyrateLimiter/master/docs/_static/logo.png\" alt=\"PyrateLimiter logo\" height=\"120\">\n</p>\n\n<h1 align=\"center\">PyrateLimiter</h1>\n\n<p align=\"center\">\n  <em>A fast, async-friendly rate limiter for Python — pluggable algorithms and backends.</em>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://pypi.org/project/pyrate-limiter\"><img src=\"https://img.shields.io/pypi/v/pyrate-limiter?color=E5484D\" alt=\"PyPI version\"></a>\n  <a href=\"https://pypi.org/project/pyrate-limiter\"><img src=\"https://img.shields.io/pypi/pyversions/pyrate-limiter\" alt=\"Python versions\"></a>\n  <a href=\"https://pypi.org/project/pyrate-limiter\"><img src=\"https://img.shields.io/pypi/dm/pyrate-limiter?color=blue\" alt=\"Downloads\"></a>\n  <a href=\"https://codecov.io/gh/vutran1710/PyrateLimiter\"><img src=\"https://codecov.io/gh/vutran1710/PyrateLimiter/branch/master/graph/badge.svg?token=E0Q0YBSINS\" alt=\"codecov\"></a>\n  <a href=\"https://pyratelimiter.readthedocs.io\"><img src=\"https://img.shields.io/readthedocs/pyratelimiter\" alt=\"Docs\"></a>\n  <a href=\"https://pypi.org/project/pyrate-limiter\"><img src=\"https://img.shields.io/pypi/l/pyrate-limiter\" alt=\"License\"></a>\n</p>\n\n<p align=\"center\">\n  <b><a href=\"https://pyratelimiter.readthedocs.io\">Documentation</a></b> ·\n  <b><a href=\"#quickstart\">Quickstart</a></b> ·\n  <b><a href=\"#backends\">Backends</a></b> ·\n  <b><a href=\"https://github.com/vutran1710/PyrateLimiter/blob/master/docs/migrating.md\">Migrating from v3</a></b>\n</p>\n\n> [!NOTE]\n> **Upgrading from v3.x?** The v4 API is simpler and has breaking changes — see the [Migration Guide](https://github.com/vutran1710/PyrateLimiter/blob/master/docs/migrating.md).\n\n---\n\n## Contents\n\n- [Features](#features)\n- [Installation](#installation)\n- [Quickstart](#quickstart)\n- [How it works](#how-it-works)\n- [Core concepts](#core-concepts)\n- [Defining rates & buckets](#defining-rates--buckets)\n- [Algorithms](#algorithms)\n  - [GCRA / Token bucket](#gcra--token-bucket)\n- [Everyday usage](#everyday-usage)\n  - [Blocking, non-blocking & timeout](#blocking-non-blocking--timeout)\n  - [Iterators](#iterators)\n  - [Weight](#weight)\n  - [Decorator](#decorator)\n  - [Context manager](#context-manager)\n  - [asyncio & event loops](#asyncio--event-loops)\n- [Backends](#backends)\n- [Web request rate limiting](#web-request-rate-limiting)\n- [Advanced usage](#advanced-usage)\n  - [Custom routing with BucketFactory](#custom-routing-with-bucketfactory)\n  - [Custom & distributed clocks](#custom--distributed-clocks)\n  - [Leaking](#leaking)\n  - [Concurrency](#concurrency)\n  - [Custom backends](#custom-backends)\n- [Examples](#examples)\n\n## Features\n\n- 🧮 **Pluggable algorithms** — sliding-window log (exact, the default), fixed window, and GCRA / token bucket (constant memory).\n- ⏱️ **Multiple rates at once** — e.g. *5/second* **and** *1000/hour* on the same key.\n- 🔑 **Per-key limits** — track different services, users, or resources independently.\n- 🧩 **Pluggable backends** — in-memory, SQLite, Redis (sync **and** async), Postgres, and multiprocessing.\n- ⚡ **Sync & async** — the same API works in both; async paths never block the event loop.\n- 🎀 **Direct calls or decorators** — `limiter.try_acquire(...)` or `@limiter.as_decorator(...)`.\n- 🚦 **Blocking or non-blocking** — wait for a permit (with optional timeout) or fail fast.\n\n## Installation\n\nPyrateLimiter requires **Python 3.10+**.\n\n```sh\npip install pyrate-limiter\n# or\nconda install --channel conda-forge pyrate-limiter\n```\n\nOptional backends pull in their own drivers:\n\n```sh\npip install \"pyrate-limiter[all]\"        # redis + psycopg (Postgres) + filelock\n```\n\nOr just the one you need:\n\n```sh\npip install \"pyrate-limiter[redis]\"      # RedisBucket, RedisStateStore\npip install \"pyrate-limiter[postgres]\"   # PostgresBucket\npip install \"pyrate-limiter[filelock]\"   # multi-process SQLite\n```\n\n## Quickstart\n\nLimit to **5 requests per 2 seconds**:\n\n```python\nfrom pyrate_limiter import Duration, Rate, Limiter\n\n# A Limiter with a single rate, backed by an in-memory bucket\nlimiter = Limiter(Rate(5, Duration.SECOND * 2))\n\n# Blocking (default): waits until a permit is available\nfor i in range(6):\n    limiter.try_acquire(\"my-resource\")\n    print(f\"acquired {i}\")\n\n# Non-blocking: returns False immediately when the bucket is full\nif not limiter.try_acquire(\"my-resource\", blocking=False):\n    print(\"rate limited!\")\n```\n\nPrefer a one-liner? The `limiter_factory` covers the common cases:\n\n```python\nfrom pyrate_limiter import Duration, limiter_factory\n\nlimiter = limiter_factory.create_inmemory_limiter(rate_per_duration=5, duration=Duration.SECOND)\nlimiter.try_acquire(\"my-resource\")\n```\n\n## How it works\n\n```mermaid\nflowchart TB\n    user([Your application]):::ext\n    user -->|\"limit a key: try_acquire · try_acquire_async · @as_decorator\"| limiter\n\n    subgraph pyrate[\"PyrateLimiter\"]\n        direction TB\n        limiter[\"Limiter<br/>public API\"]:::api\n        factory[\"BucketFactory<br/>routes each key to its bucket\"]:::core\n        leaker[\"Leaker<br/>background cleanup\"]:::leak\n        clock([\"Clock<br/>time source\"]):::clk\n\n        limiter --> factory\n        factory -->|routes to| backends\n        leaker -.->|periodic leak| backends\n        backends -->|reads time from| clock\n\n        subgraph backends[\"Bucket backend — choose one\"]\n            direction LR\n            mem[\"InMemory\"]:::bkt\n            sqlite[\"SQLite\"]:::bkt\n            redis[\"Redis<br/>sync · async\"]:::bkt\n            pg[\"Postgres\"]:::bkt\n            mp[\"Multiprocess\"]:::bkt\n        end\n    end\n\n    classDef api fill:#E5484D,color:#ffffff,stroke:#E5484D;\n    classDef core fill:#242A33,color:#ffffff,stroke:#242A33;\n    classDef bkt fill:#EEF2F6,color:#242A33,stroke:#CBD5E1;\n    classDef clk fill:#ffffff,color:#242A33,stroke:#242A33;\n    classDef leak fill:#F2C94C,color:#242A33,stroke:#E0B53C;\n    classDef ext fill:#ffffff,color:#242A33,stroke:#9AA5B1;\n```\n\n**The bucket analogy** — a bucket represents a fixed capacity (a service, an API\nquota, …). It *fills* as requests arrive and *drains* over time. When the bucket\nis **full**, new requests are delayed (blocking) or rejected (non-blocking).\n\nExactly *how* it drains is the [algorithm](#algorithms)'s business. By default a\nrequest stops counting once it falls out of a rolling window; with\n[`GCRA`/`TokenBucket`](#gcra--token-bucket) the bucket genuinely leaks at a\nconstant rate, which is the [Leaky Bucket algorithm](https://en.wikipedia.org/wiki/Leaky_bucket)\nproper.\n\n## Core concepts\n\n| Component | Role |\n|---|---|\n| **`Clock`** | Timestamps incoming items. Only needs `now() -> int` (sync or async). |\n| **`Bucket`** | Stores timestamped items; enforces the rates; `leak()`s out expired items. |\n| **`BucketFactory`** | Timestamps & routes each item to the right bucket; schedules background leaking. |\n| **`Limiter`** | The friendly façade. Sync/async, blocking/non-blocking, direct call or decorator; thread-safe via `RLock` (and `asyncio.Lock` when async). |\n\nFor simple cases you only ever touch `Limiter` and `Rate` — the rest is wired up for you.\n\n## Defining rates & buckets\n\nAn API might allow *500/hour*, *1000/day*, and *10000/month*. Express each as a `Rate(limit, interval)`:\n\n```python\nfrom pyrate_limiter import Duration, Rate\n\nrates = [\n    Rate(500, Duration.HOUR),       # 500 requests per hour\n    Rate(1000, Duration.DAY),       # 1000 requests per day\n    Rate(10000, Duration.WEEK * 4), # ~10000 requests per month\n]\n```\n\n> [!IMPORTANT]\n> Rates must be **ordered generous-to-tight**: increasing interval, increasing limit, and a non-increasing `limit/interval` ratio. Ill-formed lists raise `ValueError` at construction. Check a list yourself with `validate_rate_list(rates)`.\n\nPass the rates straight to a `Limiter` (uses an in-memory bucket), or build a specific bucket:\n\n```python\nfrom pyrate_limiter import InMemoryBucket, Limiter\n\nlimiter = Limiter(rates)            # shortcut: in-memory bucket\n# equivalent to:\nlimiter = Limiter(InMemoryBucket(rates))\n\nlimiter.try_acquire(\"hello world\")\n```\n\nSee [Backends](#backends) for Redis, SQLite, Postgres, and multiprocessing.\n\n## Algorithms\n\nEvery bucket takes an `algorithm=`. The default is a **sliding window log**:\nexact, but it stores one entry per consumed unit.\n\n```python\nfrom pyrate_limiter import FixedWindow, InMemoryBucket, Rate, Duration\n\nbucket = InMemoryBucket([Rate(100, Duration.HOUR)], algorithm=FixedWindow())\n```\n\n| Algorithm | Stores | Trade-off |\n|---|---|---|\n| **`SlidingWindowLog`** *(default)* | One entry per consumed unit | Exact. Never allows a burst above `limit` in any rolling `interval`. |\n| **`FixedWindow`** | One entry per consumed unit | Coarser: up to `2 * limit` can pass across a boundary. Cheap to reason about. |\n| **`GCRA`** / **`TokenBucket`** | A couple of numbers, whatever the traffic | Constant memory and a smooth output rate. Needs a `StateBucket`. |\n\nReach for `FixedWindow` when you are mirroring an upstream API that genuinely\nresets on a boundary — a quota that refreshes on the hour, or at midnight UTC.\nIts boundary burst is real and worth seeing:\n\n```python\nbucket = InMemoryBucket([Rate(3, Duration.SECOND)], algorithm=FixedWindow())\n# 3 requests just before the boundary, 3 more just after it:\n# 6 requests inside ~100ms, both windows within their limit.\n```\n\n### GCRA / Token bucket\n\nThe window algorithms keep one stored entry per consumed unit. That is what\nmakes them exact, and it is also why a `RedisBucket` sorted set grows without\nbound on long windows. `GCRA` keeps **one number per rate instead** — the moment\nthe bucket would next be empty — so storage stays the same size forever.\n\nUse a `StateBucket`:\n\n```python\nfrom pyrate_limiter import Duration, Limiter, Rate, StateBucket, TokenBucket\n\n# 5 requests/second sustained, up to 10 in one lump\nbucket = StateBucket([Rate(5, Duration.SECOND, burst=10)], algorithm=TokenBucket())\nlimiter = Limiter(bucket)\n```\n\nOr the one-liner:\n\n```python\nfrom pyrate_limiter import limiter_factory\n\nlimiter = limiter_factory.create_token_bucket_limiter(rate_per_duration=5, burst=10)\n```\n\n`TokenBucket` **is** `GCRA` — a bucket of `burst` tokens refilling at\n`limit / interval` admits exactly what GCRA does with an emission interval of\n`interval / limit`. Two names, one implementation.\n\n**`burst` controls how bursty you allow the output to be.** It defaults to\n`limit` (classic token bucket: a full bucket at rest). `burst=1` produces a\nperfectly smooth drip with no reserve at all.\n\nFor Redis, use a `RedisStateStore`:\n\n```python\nfrom redis import Redis\nfrom pyrate_limiter import Rate, RedisStateStore, StateBucket, Duration\n\nredis = Redis.from_url(\"redis://localhost:6379\")\nstore = RedisStateStore(redis, \"my-key\")          # sync or async client\nbucket = StateBucket([Rate(1000, Duration.MINUTE)], store=store)\n```\n\nThe transition runs as a Lua script, so the read-modify-write is atomic across\nclients, and the key carries a TTL so idle keys clean themselves up. For a\n1000/minute limit at saturation this is **one hash field of ~100 bytes** against\nroughly 89 KB of sorted set — and no `leak()` to schedule.\n\n> [!NOTE]\n> A `StateBucket` keeps no per-item log, so `peek()` returns `None` and `leak()`\n> is a no-op. `count()` reports how many units are currently *owed* — an\n> estimate that drains with time, not a log length.\n\n**Clocks matter more here.** GCRA measures elapsed time, so state shared between\nmachines needs a shared clock. `RedisStateStore` defaults the bucket to\n`WallClock` (epoch ms) for exactly this reason; local stores default to\n`MonotonicClock`.\n\n## Everyday usage\n\n### Blocking, non-blocking & timeout\n\n`try_acquire` **blocks by default** until a permit frees up:\n\n```python\nfrom pyrate_limiter import Rate, Limiter, Duration\n\nlimiter = Limiter(Rate(3, Duration.SECOND))\n\nfor i in range(5):\n    limiter.try_acquire(\"item\")     # blocks when the bucket is full\n```\n\nFail fast instead with `blocking=False`:\n\n```python\nif not limiter.try_acquire(\"item\", blocking=False):\n    print(\"rate limited!\")\n```\n\nIn async code use `try_acquire_async`, optionally with a `timeout` (seconds):\n\n```python\nacquired = await limiter.try_acquire_async(\"item\", timeout=5)\nif not acquired:\n    print(\"timed out waiting for a permit\")\n```\n\nThe `buffer_ms` Limiter parameter (default `50`) adds a small slack to absorb clock drift:\n\n```python\nfrom pyrate_limiter import Rate, Duration, InMemoryBucket, Limiter\n\nbucket = InMemoryBucket([Rate(5, Duration.SECOND)])\nlimiter = Limiter(bucket, buffer_ms=100)\n```\n\n### Iterators\n\n`limited_iter` and `limited_async_iter` acquire a permit before advancing the\nsource iterator. This is useful when advancing a lazy iterator triggers an API\nrequest. They consume the input lazily without materializing it:\n\n```python\nfor item in limiter.limited_iter(some_iterator(), name=\"api\"):\n    process(item)\n\nasync for item in limiter.limited_async_iter(some_async_iterator(), name=\"api\"):\n    await process(item)\n```\n\nUse `limited_iter` with a synchronous bucket and `limited_async_iter` with an\nasync iterable and async-safe limiter.\nThe permit is acquired for each attempted advance, including the final advance\nthat discovers the source is exhausted.\n\n### Weight\n\nItems can carry weight (default `1`). An item of weight `W` consumes `W` unit-slots atomically — either all `W` fit or none do:\n\n```text\nBigItem(weight=5, name=\"item\") → 5 × item(weight=1, name=\"item\", same timestamp)\n```\n\n```python\nlimiter.try_acquire(\"the-sun\", weight=10)\n```\n\n### Decorator\n\n`as_decorator` wraps any sync **or** async function:\n\n```python\nfrom pyrate_limiter import Rate, Duration, Limiter\n\nlimiter = Limiter(Rate(5, Duration.SECOND))\n\n@limiter.as_decorator(name=\"api_call\", weight=1)\ndef handle_something(*args, **kwargs):\n    ...\n\n@limiter.as_decorator(name=\"background_job\", weight=2)\nasync def handle_something_async(*args, **kwargs):\n    ...\n```\n\n### Context manager\n\n`Limiter` releases its resources (background leak tasks, connections) on exit:\n\n```python\nfrom pyrate_limiter import Rate, Duration, Limiter\n\nwith Limiter(Rate(5, Duration.SECOND)) as limiter:\n    limiter.try_acquire(\"item\")\n# resources released here\n\n# …or close manually\nlimiter = Limiter(Rate(5, Duration.SECOND))\ntry:\n    limiter.try_acquire(\"item\")\nfinally:\n    limiter.close()\n```\n\nClosing waits for the background sync worker to stop before closing its buckets,\nincluding any leak callback already running. A leak callback may itself close\nthe limiter; in that case the worker stops before visiting another bucket.\nAsync leak tasks receive a cancellation request on their owning event loop;\nthe synchronous `close()` method does not wait for those tasks to finish.\n\n### asyncio & event loops\n\nUse `try_acquire_async` so waiting uses `asyncio.sleep` instead of blocking the\nloop. Async bucket construction schedules a background leak task, so create the\nlimiter while an event loop is running. With a sync bucket, wrap it in\n`BucketAsyncWrapper`:\n\n```python\nimport asyncio\nfrom pyrate_limiter import BucketAsyncWrapper, InMemoryBucket, Rate, Duration, Limiter\n\nasync def main():\n    limiter = Limiter(BucketAsyncWrapper(InMemoryBucket([Rate(5, Duration.SECOND)])))\n    try:\n        await limiter.try_acquire_async(\"item\")\n    finally:\n        limiter.close()\n\nasyncio.run(main())\n```\n\n## Backends\n\n| Backend | Sync | Async | Persistent | Multi-process | Best for |\n|---|:---:|:---:|:---:|:---:|---|\n| **InMemoryBucket** | ✅ | (wrap) | ❌ | ❌ | single process, fastest |\n| **SQLiteBucket** | ✅ | ❌ | ✅ | ✅ (file lock) | persistence / one host, many processes |\n| **RedisBucket** | ✅ | ✅ | ✅ | ✅ | distributed across hosts |\n| **PostgresBucket** | ✅ | ❌ | ✅ | ✅ | distributed, already on Postgres |\n| **MultiprocessBucket** | ✅ | (wrap) | ❌ | ✅ | a single `multiprocessing` pool |\n| **BucketAsyncWrapper** | — | ✅ | — | — | make any sync bucket async-safe |\n\nEvery bucket takes a `List[Rate]`.\n\n### InMemoryBucket\n\n```python\nfrom pyrate_limiter import InMemoryBucket, Rate, Duration\n\nbucket = InMemoryBucket([Rate(5, Duration.MINUTE * 2)])\n```\n\n### RedisBucket\n\nStores items in a sorted set (key = item name, score = timestamp). Use the `init` classmethod — it works for sync **and** async clients (just `await` it for async):\n\n```python\nfrom pyrate_limiter import RedisBucket, Rate, Duration\n\nrates = [Rate(5, Duration.MINUTE * 2)]\n\n# sync\nfrom redis import ConnectionPool, Redis\nredis_db = Redis(connection_pool=ConnectionPool.from_url(\"redis://localhost:6379\"))\nbucket = RedisBucket.init(rates, redis_db, \"bucket-key\")\n\n# async\nfrom redis.asyncio import ConnectionPool as AsyncPool, Redis as AsyncRedis\nredis_db = AsyncRedis(connection_pool=AsyncPool.from_url(\"redis://localhost:6379\"))\nbucket = await RedisBucket.init(rates, redis_db, \"bucket-key\")\n```\n\nRedisBucket stores one sorted-set member per consumed unit for exact sliding-window checks. For high-volume, long-window limits such as daily or monthly quotas, the retained sorted set can grow large; use shorter windows or a coarser counter-based backend if predictable memory and latency are more important than exact per-item history.\n\n### SQLiteBucket\n\nPersists state to SQLite (sync only):\n\n```python\nfrom pyrate_limiter import SQLiteBucket, Rate, Duration, Limiter\n\nrate = Rate(5, Duration.MINUTE)\n# set use_file_lock=True to share one DB file across processes on a host\nbucket = SQLiteBucket.init_from_file([rate], use_file_lock=False)\nlimiter = Limiter(bucket)\n```\n\n`init_from_file(rates, table=\"rate_bucket\", db_path=None, create_new_table=True, use_file_lock=False)` — `db_path=None` uses a temp file; `use_file_lock=True` uses [`filelock`](https://pypi.org/project/filelock/) for multi-process access on a single host.\n\n### PostgresBucket\n\nRequires `psycopg[pool]` (install via the `[all]` extra). Sync only. Use the built-in `PostgresClock`, or a custom time source:\n\n```python\nfrom pyrate_limiter import PostgresBucket, Rate, PostgresClock\nfrom psycopg_pool import ConnectionPool\n\npool = ConnectionPool(\"postgresql://postgres:postgres@localhost:5432\")\nbucket = PostgresBucket(pool, \"my_bucket_table\", [Rate(3, 1000), Rate(4, 1500)])\n```\n\n### MultiprocessBucket\n\nShares a `ListProxy` across a `multiprocessing` pool / `ProcessPoolExecutor`, guarded by a multiprocessing lock. See [in_memory_multiprocess.py](https://github.com/vutran1710/PyrateLimiter/blob/master/examples/in_memory_multiprocess.py).\n\n> Under contention `bucket.waiting` estimates can be off, so prefer `try_acquire(..., blocking=True)` (the default) — the item keeps retrying instead of returning `False` on a transient miss.\n\n### BucketAsyncWrapper\n\nWraps a sync bucket so every method returns an awaitable, letting the Limiter use `asyncio.sleep` during delays. See [asyncio & event loops](#asyncio--event-loops).\n\n## Web request rate limiting\n\nDrop-in helpers for the popular HTTP clients live in `pyrate_limiter.extras`:\n\n<details>\n<summary><b>AIOHTTP</b></summary>\n\n```python\nfrom pyrate_limiter import Duration, limiter_factory\nfrom pyrate_limiter.extras.aiohttp_limiter import RateLimitedSession\n\nlimiter = limiter_factory.create_inmemory_limiter(rate_per_duration=2, duration=Duration.SECOND)\nsession = RateLimitedSession(limiter)\n```\n[aiohttp_ratelimiter.py](https://github.com/vutran1710/PyrateLimiter/blob/master/examples/aiohttp_ratelimiter.py)\n</details>\n\n<details>\n<summary><b>HTTPX</b></summary>\n\n```python\nimport httpx\nfrom pyrate_limiter import Duration, limiter_factory\nfrom pyrate_limiter.extras.httpx_limiter import AsyncRateLimiterTransport, RateLimiterTransport\n\nlimiter = limiter_factory.create_inmemory_limiter(rate_per_duration=1, duration=Duration.SECOND)\n\nwith httpx.Client(transport=RateLimiterTransport(limiter=limiter)) as client:\n    client.get(\"https://example.com\")\n\nasync with httpx.AsyncClient(transport=AsyncRateLimiterTransport(limiter=limiter)) as client:\n    await client.get(\"https://example.com\")\n```\n[httpx_ratelimiter.py](https://github.com/vutran1710/PyrateLimiter/blob/master/examples/httpx_ratelimiter.py)\n</details>\n\n<details>\n<summary><b>HTTPX2</b></summary>\n\n```python\nimport httpx2\nfrom pyrate_limiter import Duration, limiter_factory\nfrom pyrate_limiter.extras.httpx2_limiter import AsyncRateLimiterTransport, RateLimiterTransport\n\nlimiter = limiter_factory.create_inmemory_limiter(rate_per_duration=1, duration=Duration.SECOND)\n\nwith httpx2.Client(transport=RateLimiterTransport(limiter=limiter)) as client:\n    client.get(\"https://example.com\")\n\nasync with httpx2.AsyncClient(transport=AsyncRateLimiterTransport(limiter=limiter)) as client:\n    await client.get(\"https://example.com\")\n```\n[httpx2_ratelimiter.py](https://github.com/vutran1710/PyrateLimiter/blob/master/examples/httpx2_ratelimiter.py)\n</details>\n\n<details>\n<summary><b>Requests</b></summary>\n\n```python\nfrom pyrate_limiter import Duration, limiter_factory\nfrom pyrate_limiter.extras.requests_limiter import RateLimitedRequestsSession\n\nlimiter = limiter_factory.create_inmemory_limiter(rate_per_duration=2, duration=Duration.SECOND)\nsession = RateLimitedRequestsSession(limiter)\n```\n[requests_ratelimiter.py](https://github.com/vutran1710/PyrateLimiter/blob/master/examples/requests_ratelimiter.py)\n</details>\n\n## Advanced usage\n\n### Custom routing with BucketFactory\n\nWhen items must be routed to different buckets (per user, per endpoint, …), implement a `BucketFactory`. At minimum, define `wrap_item` and `get`:\n\n```python\nfrom pyrate_limiter import (\n    AbstractBucket, BucketFactory, RateItem, MonotonicClock,\n    InMemoryBucket, Rate, Duration, Limiter,\n)\n\nclass SingleRouteFactory(BucketFactory):\n    def __init__(self, clock, bucket):\n        self.clock = clock\n        self.bucket = bucket\n        self.schedule_leak(bucket)   # run background leaking for this bucket\n\n    def wrap_item(self, name: str, weight: int = 1) -> RateItem:\n        return RateItem(name, self.clock.now(), weight=weight)\n\n    def get(self, _item: RateItem) -> AbstractBucket:\n        return self.bucket\n```\n\nTo create buckets on demand, use `self.create(bucket_class, *args, **kwargs)` — it builds the bucket **and** schedules its leak:\n\n```python\nclass PerNameFactory(BucketFactory):\n    def __init__(self, clock):\n        self.clock = clock\n        self.buckets = {}\n\n    def wrap_item(self, name: str, weight: int = 1) -> RateItem:\n        return RateItem(name, self.clock.now(), weight=weight)\n\n    def get(self, item: RateItem) -> AbstractBucket:\n        if item.name not in self.buckets:\n            self.buckets[item.name] = self.create(InMemoryBucket, [Rate(5, Duration.SECOND)])\n        return self.buckets[item.name]\n```\n\nThen hand the factory to a Limiter:\n\n```python\nlimiter = Limiter(SingleRouteFactory(MonotonicClock(), InMemoryBucket([Rate(5, Duration.SECOND)])))\nlimiter.try_acquire(\"the-earth\")\nlimiter.try_acquire(\"the-sun\", weight=100)\n```\n\n### Custom & distributed clocks\n\nIn v4 each **bucket** owns its time source via `bucket.now()` — the `Limiter` no longer takes a `clock=` parameter. To make distributed workers agree on \"now\" (e.g. a shared Redis/DB clock), either **override `now()`** on a bucket subclass (works on every backend, keeps `leak` consistent), or assign a clock to buckets that delegate to `self._clock` (e.g. `InMemoryBucket`, `PostgresBucket`):\n\n```python\nfrom pyrate_limiter import AbstractClock, InMemoryBucket, RedisBucket, Rate, Duration\n\nclass RedisClock(AbstractClock):\n    def __init__(self, redis):\n        self.redis = redis\n\n    def now(self) -> int:\n        seconds, microseconds = self.redis.time()\n        return seconds * 1000 + microseconds // 1000\n\n# Option A — override now() (recommended)\nclass RedisTimeBucket(RedisBucket):\n    def now(self) -> int:\n        seconds, microseconds = self.redis.time()\n        return seconds * 1000 + microseconds // 1000\n\n# Option B — inject a clock into a bucket that uses self._clock\nbucket = InMemoryBucket([Rate(5, Duration.SECOND)])\nbucket._clock = RedisClock(redis_client)\n```\n\nBuilt-in clocks: `MonotonicClock` (default), `MonotonicAsyncClock`, `PostgresClock`, `SQLiteClock`.\n\n### Leaking\n\nBuckets shouldn't hold items forever. Each bucket implements `leak(current_timestamp=None)` to drop expired items, and `BucketFactory.schedule_leak(bucket)` runs that in the background (default interval **10 s**):\n\n```python\nfactory.schedule_leak(bucket)   # background leak for this bucket\n```\n\nChange the interval (in **milliseconds**) via the `leak_interval` property:\n\n```python\nclass MyFactory(BucketFactory):\n    def __init__(self, clock, buckets):\n        self.clock = clock\n        self.leak_interval = 5000          # leak every 5s\n        for bucket in buckets:\n            self.schedule_leak(bucket)\n```\n\n### Concurrency\n\nLocking is handled at the `Limiter` level. `try_acquire` takes a thread `RLock`; `try_acquire_async` takes a loop-local `asyncio.Lock` in front of the `RLock`; `MultiprocessBucket` adds a multiprocessing lock on top. (`SQLiteBucket` manages its own locking.)\n\n### Custom backends\n\nImplement [`pyrate_limiter.AbstractBucket`](https://github.com/vutran1710/PyrateLimiter/blob/master/pyrate_limiter/abstracts/bucket.py) to add your own backend. The test suite doubles as a conformance spec:\n\n1. Fork the repo.\n2. Implement your bucket against `AbstractBucket`.\n3. Add a `create_bucket` to `tests/conftest.py` and wire it into the `create_bucket` fixture.\n4. Run the suite — if it passes, your backend is good to go.\n\n## Examples\n\n- [asyncio_ratelimit.py](https://github.com/vutran1710/PyrateLimiter/blob/master/examples/asyncio_ratelimit.py) — rate-limiting asyncio tasks\n- [asyncio_decorator.py](https://github.com/vutran1710/PyrateLimiter/blob/master/examples/asyncio_decorator.py) — the decorator with async functions\n- [httpx_ratelimiter.py](https://github.com/vutran1710/PyrateLimiter/blob/master/examples/httpx_ratelimiter.py) — HTTPX, sync / async / multiprocess\n- [httpx2_ratelimiter.py](https://github.com/vutran1710/PyrateLimiter/blob/master/examples/httpx2_ratelimiter.py) — HTTPX2, sync / async / multiprocess\n- [in_memory_multiprocess.py](https://github.com/vutran1710/PyrateLimiter/blob/master/examples/in_memory_multiprocess.py) — multiprocessing with an in-memory bucket\n- [sqlite_filelock_multiprocess.py](https://github.com/vutran1710/PyrateLimiter/blob/master/examples/sqlite_filelock_multiprocess.py) — multiprocessing with SQLite + a file lock\n- [token_bucket.py](https://github.com/vutran1710/PyrateLimiter/blob/master/examples/token_bucket.py) — GCRA / token bucket: burst, then a steady drip\n\n---\n\n<p align=\"center\"><sub>Full docs at <a href=\"https://pyratelimiter.readthedocs.io\">pyratelimiter.readthedocs.io</a> · <a href=\"https://github.com/vutran1710/PyrateLimiter/blob/master/CONTRIBUTING.md\">Contributing</a> · <a href=\"https://github.com/vutran1710/PyrateLimiter/blob/master/CHANGELOG.md\">Changelog</a></sub></p>\n",
+        "description_content_type": "text/markdown",
+        "keywords": [
+          "aiohttp",
+          "httpx",
+          "httpx2",
+          "leaky-bucket",
+          "limiter",
+          "rate",
+          "rate-limiter",
+          "rate_limiter",
+          "ratelimit",
+          "ratelimiter",
+          "ratelimiting",
+          "requests",
+          "throttle"
+        ],
+        "author_email": "vutr <me@vutr.io>",
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Operating System :: OS Independent",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Topic :: Software Development :: Documentation",
+          "Topic :: Software Development :: Libraries :: Python Modules",
+          "Typing :: Typed"
+        ],
+        "requires_dist": [
+          "filelock>=3.0; extra == 'all'",
+          "psycopg[pool]>=3.2.9; extra == 'all'",
+          "redis>=6.2.0; extra == 'all'",
+          "filelock>=3.0; extra == 'filelock'",
+          "psycopg[pool]>=3.2.9; extra == 'postgres'",
+          "redis>=6.2.0; extra == 'redis'"
+        ],
+        "requires_python": ">=3.10",
+        "project_url": [
+          "Homepage, https://github.com/vutran1710/PyrateLimiter",
+          "Repository, https://github.com/vutran1710/PyrateLimiter",
+          "Documentation, https://pyratelimiter.readthedocs.io"
+        ],
+        "provides_extra": [
+          "all",
+          "filelock",
+          "postgres",
+          "redis"
+        ]
+      }
+    },
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/92/9d/c4e665119135114480843e7ab388fa94d8480650450e6f8e26b70d323a4c/urllib3-2.8.0-py3-none-any.whl",
+        "archive_info": {
+          "hash": "sha256=0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
+          "hashes": {
+            "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3"
+          }
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": false,
+      "metadata": {
+        "metadata_version": "2.5",
+        "name": "urllib3",
+        "version": "2.8.0",
+        "summary": "HTTP library with thread-safe connection pooling, file post, and more.",
+        "description": "<h1 align=\"center\">\n\n![urllib3](https://github.com/urllib3/urllib3/raw/main/docs/_static/banner_github.svg)\n\n</h1>\n\n<p align=\"center\">\n  <a href=\"https://pypi.org/project/urllib3\"><img alt=\"PyPI Version\" src=\"https://img.shields.io/pypi/v/urllib3.svg?maxAge=86400\" /></a>\n  <a href=\"https://pypi.org/project/urllib3\"><img alt=\"Python Versions\" src=\"https://img.shields.io/pypi/pyversions/urllib3.svg?maxAge=86400\" /></a>\n  <a href=\"https://discord.gg/urllib3\"><img alt=\"Join our Discord\" src=\"https://img.shields.io/discord/756342717725933608?color=%237289da&label=discord\" /></a>\n  <a href=\"https://github.com/urllib3/urllib3/actions?query=workflow%3ACI\"><img alt=\"Coverage Status\" src=\"https://img.shields.io/badge/coverage-100%25-success\" /></a>\n  <a href=\"https://github.com/urllib3/urllib3/actions/workflows/ci.yml?query=branch%3Amain\"><img alt=\"Build Status on GitHub\" src=\"https://github.com/urllib3/urllib3/actions/workflows/ci.yml/badge.svg?branch:main&workflow:CI\" /></a>\n  <a href=\"https://urllib3.readthedocs.io\"><img alt=\"Documentation Status\" src=\"https://readthedocs.org/projects/urllib3/badge/?version=latest\" /></a><br>\n  <a href=\"https://deps.dev/pypi/urllib3\"><img alt=\"OpenSSF Scorecard\" src=\"https://api.securityscorecards.dev/projects/github.com/urllib3/urllib3/badge\" /></a>\n  <a href=\"https://slsa.dev\"><img alt=\"SLSA 3\" src=\"https://slsa.dev/images/gh-badge-level3.svg\" /></a>\n  <a href=\"https://bestpractices.coreinfrastructure.org/projects/6227\"><img alt=\"CII Best Practices\" src=\"https://bestpractices.coreinfrastructure.org/projects/6227/badge\" /></a>\n</p>\n\nurllib3 is a powerful, *user-friendly* HTTP client for Python.\nurllib3 brings many critical features that are missing from the Python\nstandard libraries:\n\n- Thread safety.\n- Connection pooling.\n- Client-side SSL/TLS verification.\n- File uploads with multipart encoding.\n- Helpers for retrying requests and dealing with HTTP redirects.\n- Support for gzip, deflate, brotli, and zstd encoding.\n- Proxy support for HTTP and SOCKS.\n- 100% test coverage.\n\n... and many more features, but most importantly: Our maintainers have a 15+\nyear track record of maintaining urllib3 with the highest code standards and\nattention to security and safety.\n\n[Much of the Python ecosystem already uses urllib3](https://urllib3.readthedocs.io/en/stable/#who-uses)\nand you should too.\n\n\n## Installing\n\nurllib3 can be installed with [pip](https://pip.pypa.io):\n\n```bash\n$ python -m pip install urllib3\n```\n\nAlternatively, you can grab the latest source code from [GitHub](https://github.com/urllib3/urllib3):\n\n```bash\n$ git clone https://github.com/urllib3/urllib3.git\n$ cd urllib3\n$ pip install .\n```\n\n## Getting Started\n\nurllib3 is easy to use:\n\n```python3\n>>> import urllib3\n>>> resp = urllib3.request(\"GET\", \"http://httpbin.org/robots.txt\")\n>>> resp.status\n200\n>>> resp.data\nb\"User-agent: *\\nDisallow: /deny\\n\"\n```\n\nurllib3 has usage and reference documentation at [urllib3.readthedocs.io](https://urllib3.readthedocs.io).\n\n\n## Community\n\nurllib3 has a [community Discord channel](https://discord.gg/urllib3) for asking questions and\ncollaborating with other contributors. Drop by and say hello 👋\n\n\n## Contributing\n\nurllib3 welcomes contributions. Please read our\n[contributing documentation](https://urllib3.readthedocs.io/en/latest/contributing.html)\nbefore starting work.\n\nCheck for existing pull requests addressing the same issue, and share feedback\nand suggestions in the existing pull request and issue. Duplicate pull\nrequests, including alternative solutions, will be rejected without review\nunless a maintainer has approved opening an alternative pull request in\nadvance.\n\n\n## Security Disclosures\n\nTo report a security vulnerability, please use the\n[Tidelift security contact](https://tidelift.com/security).\nTidelift will coordinate the fix and disclosure with maintainers.\n\nSee the repository\n[Security Policy](https://urllib3.readthedocs.io/en/latest/security.html)\nfor more details.\n\n\n## Maintainers\n\nMeet our maintainers since 2008:\n\n- Current Lead: [@illia-v](https://github.com/illia-v) (Illia Volochii)\n- [@sethmlarson](https://github.com/sethmlarson) (Seth M. Larson)\n- [@pquentin](https://github.com/pquentin) (Quentin Pradet)\n- [@theacodes](https://github.com/theacodes) (Thea Flowers)\n- [@haikuginger](https://github.com/haikuginger) (Jess Shapiro)\n- [@lukasa](https://github.com/lukasa) (Cory Benfield)\n- [@sigmavirus24](https://github.com/sigmavirus24) (Ian Stapleton Cordasco)\n- [@shazow](https://github.com/shazow) (Andrey Petrov)\n\n👋\n\n\n## Sponsorship\n\nIf your company benefits from this library, please consider [sponsoring its\ndevelopment](https://urllib3.readthedocs.io/en/latest/sponsors.html).\n\n\n## For Enterprise\n\nProfessional support for urllib3 is available as part of the [Tidelift\nSubscription][1]. Tidelift gives software development teams a single source for\npurchasing and maintaining their software, with professional grade assurances\nfrom the experts who know it best, while seamlessly integrating with existing\ntools.\n\n[1]: https://tidelift.com/subscription/pkg/pypi-urllib3?utm_source=pypi-urllib3&utm_medium=referral&utm_campaign=readme\n",
+        "description_content_type": "text/markdown",
+        "keywords": [
+          "filepost",
+          "http",
+          "httplib",
+          "https",
+          "pooling",
+          "ssl",
+          "threadsafe",
+          "urllib"
+        ],
+        "author_email": "Andrey Petrov <andrey.petrov@shazow.net>",
+        "maintainer_email": "Seth Michael Larson <sethmichaellarson@gmail.com>, Quentin Pradet <quentin@pradet.me>, Illia Volochii <illia.volochii@gmail.com>",
+        "classifier": [
+          "Environment :: Web Environment",
+          "Intended Audience :: Developers",
+          "Operating System :: OS Independent",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3 :: Only",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: 3.15",
+          "Programming Language :: Python :: Free Threading :: 2 - Beta",
+          "Programming Language :: Python :: Implementation :: CPython",
+          "Programming Language :: Python :: Implementation :: PyPy",
+          "Topic :: Internet :: WWW/HTTP",
+          "Topic :: Software Development :: Libraries"
+        ],
+        "requires_dist": [
+          "brotli>=1.2.0; (platform_python_implementation == 'CPython') and extra == 'brotli'",
+          "brotlicffi>=1.2.0.0; (platform_python_implementation != 'CPython') and extra == 'brotli'",
+          "h2<5,>=4; extra == 'h2'",
+          "pysocks!=1.5.7,<2.0,>=1.5.6; extra == 'socks'",
+          "backports-zstd>=1.0.0; (python_version < '3.14') and extra == 'zstd'"
+        ],
+        "requires_python": ">=3.10",
+        "project_url": [
+          "Changelog, https://github.com/urllib3/urllib3/blob/main/CHANGES.rst",
+          "Documentation, https://urllib3.readthedocs.io",
+          "Code, https://github.com/urllib3/urllib3",
+          "Issue tracker, https://github.com/urllib3/urllib3/issues",
+          "Security policy, https://urllib3.readthedocs.io/en/latest/security.html"
+        ],
+        "provides_extra": [
+          "brotli",
+          "h2",
+          "socks",
+          "zstd"
+        ]
+      }
+    }
+  ],
+  "environment": {
+    "implementation_name": "cpython",
+    "implementation_version": "3.12.3",
+    "os_name": "posix",
+    "platform_machine": "x86_64",
+    "platform_release": "6.8.0-151-generic",
+    "platform_system": "Linux",
+    "platform_version": "#151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026",
+    "python_full_version": "3.12.3",
+    "platform_python_implementation": "CPython",
+    "python_version": "3.12",
+    "sys_platform": "linux"
+  }
+}

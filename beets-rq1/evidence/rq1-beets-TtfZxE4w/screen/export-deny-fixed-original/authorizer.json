@@ -1,0 +1,8 @@
+[
+  {
+    "column": "acoustid_fingerprint",
+    "database": "main",
+    "denied": true,
+    "table": "items"
+  }
+]

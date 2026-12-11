@@ -1,0 +1,16 @@
+{
+  "albums": [
+    1
+  ],
+  "arm": "candidate",
+  "calls": 1,
+  "denials": 0,
+  "full_state_equal": true,
+  "outcome": {
+    "kind": "return",
+    "type": "int",
+    "value": 17
+  },
+  "output_bytes": null,
+  "output_sha256": null
+}

@@ -1,0 +1,42 @@
+{
+  "beets_source": "/home/ymy/reverseDB-main/beets-rq1/scripts/beets",
+  "beets_version": "2.14.1",
+  "packages": [
+    "# Editable install with no version control (beets==2.14.1)",
+    "-e /home/ymy/reverseDB-main/beets-rq1/scripts/beets",
+    "certifi==2026.11.20",
+    "charset-normalizer==3.5.3",
+    "confuse==2.3.1",
+    "filetype==1.2.0",
+    "idna==3.22",
+    "jellyfish==1.3.0",
+    "lap==0.5.14",
+    "mediafile==0.17.0",
+    "mutagen==1.48.1",
+    "numpy==2.5.5",
+    "packaging==26.4",
+    "pip==24.0",
+    "platformdirs==4.14.10",
+    "pyrate-limiter==4.6.0",
+    "PyYAML==6.0.4",
+    "requests==2.34.2",
+    "requests-ratelimiter==0.10.0",
+    "typing_extensions==4.16.0",
+    "Unidecode==1.4.0",
+    "urllib3==2.8.0"
+  ],
+  "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+  "source_files": {
+    "beets/dbcore/db.py": "8784f600123b6927f99103fa7dade918d5e3dac0a5fa76c85d39ad6f7c137465",
+    "beets/library/models.py": "6be842360f43ff9274948be5944eb95edd24eb2e25821568202571b5e116a460",
+    "beetsplug/export.py": "849bd4b93c2492c9e109402197edd7ddfb78b7798bc9e91aa793fb63bdcdcc83"
+  },
+  "source_identity": {
+    "archive_sha256": "08ce39b6a2c4c4130901add5e50c81eaffb351c4cdc1482c674c3a543d4d2f9f",
+    "archive_url": "https://github.com/beetbox/beets/archive/e978874d198311c51e54beb7f3df060035a10153.zip",
+    "commit": "e978874d198311c51e54beb7f3df060035a10153",
+    "method": "reviewed_local_zip",
+    "verified_files": 582
+  },
+  "sqlite": "3.45.1"
+}

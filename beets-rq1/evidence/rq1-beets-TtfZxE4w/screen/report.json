@@ -1,0 +1,41 @@
+{
+  "complete_media_equal": true,
+  "controls_valid": {
+    "export": true,
+    "getter": true
+  },
+  "exports": [
+    {
+      "arm": "original",
+      "output_bytes": 305515,
+      "output_sha256": "f485985feea60d5accb3f0f86c0d81b2934af9ba7854fee4eaf7fa567f2cd98d",
+      "query_count": 362
+    },
+    {
+      "arm": "candidate",
+      "output_bytes": 305515,
+      "output_sha256": "f485985feea60d5accb3f0f86c0d81b2934af9ba7854fee4eaf7fa567f2cd98d",
+      "query_count": 272
+    }
+  ],
+  "optimized": false,
+  "private_queries_removed": 90,
+  "retained_sql_order_equal": true,
+  "scope": "source-derived private flex read deletion; untimed semantic screen",
+  "source": {
+    "archive_sha256": "08ce39b6a2c4c4130901add5e50c81eaffb351c4cdc1482c674c3a543d4d2f9f",
+    "archive_url": "https://github.com/beetbox/beets/archive/e978874d198311c51e54beb7f3df060035a10153.zip",
+    "commit": "e978874d198311c51e54beb7f3df060035a10153",
+    "method": "reviewed_local_zip",
+    "verified_files": 582
+  },
+  "speedup_measured": false,
+  "status": "completed",
+  "strict_export_verdict": "rejected",
+  "strict_getter_verdict": "rejected",
+  "successful_export_equal": true,
+  "witness": {
+    "export": true,
+    "getter": true
+  }
+}

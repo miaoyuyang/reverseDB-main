@@ -1,0 +1,32 @@
+{
+  "admission_rule": "Any observable mismatch rejects unrestricted replacement; no timing is performed",
+  "arms": [
+    "original",
+    "candidate"
+  ],
+  "boundaries": [
+    "Album._albumtotal",
+    "ExportPlugin.run"
+  ],
+  "candidate_change": "For the first albumtotal branch, replace the private item flex query result with an empty list; retain original fixed SQL, rows, Results, Item construction and conversion",
+  "claim_rule": "A strict export witness requires passing allow and shared fixed-read controls, an actual denied flex read with an original exception, and a candidate returning the full normal output.",
+  "design": "For each boundary, policy and arm, use a fresh SQLite clone. Set all album-track tracktotal values to 17. Install the same SQLite authorizer only inside the getter. Record public output file bytes (including partial files), outcome, denials and state.",
+  "fixture": "evidence/rq1-beets-TtfZxE4w/baseline",
+  "negative_case": "Deny the item_attributes read on the real SQLite connection during Album._albumtotal; compare return/exception",
+  "policies": [
+    "allow",
+    "deny-flex",
+    "deny-fixed"
+  ],
+  "positive_case": "Complete 100-item JSON export after setting all album-track tracktotal values to 17; compare bytes and complete SQLite state",
+  "scope": "source-derived private flex read deletion; untimed semantic screen",
+  "source": {
+    "archive_sha256": "08ce39b6a2c4c4130901add5e50c81eaffb351c4cdc1482c674c3a543d4d2f9f",
+    "archive_url": "https://github.com/beetbox/beets/archive/e978874d198311c51e54beb7f3df060035a10153.zip",
+    "commit": "e978874d198311c51e54beb7f3df060035a10153",
+    "method": "reviewed_local_zip",
+    "verified_files": 582
+  },
+  "timing": false,
+  "version": "beets-strict-read-screen/v1"
+}

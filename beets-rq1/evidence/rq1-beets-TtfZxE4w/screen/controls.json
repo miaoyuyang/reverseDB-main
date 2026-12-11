@@ -1,0 +1,515 @@
+{
+  "export-allow": {
+    "candidate": {
+      "albums": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "arm": "candidate",
+      "calls": 90,
+      "denials": 0,
+      "full_state_equal": true,
+      "outcome": {
+        "kind": "return",
+        "type": "NoneType",
+        "value": null
+      },
+      "output_bytes": 305515,
+      "output_sha256": "f485985feea60d5accb3f0f86c0d81b2934af9ba7854fee4eaf7fa567f2cd98d"
+    },
+    "original": {
+      "albums": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "arm": "original",
+      "calls": 90,
+      "denials": 0,
+      "full_state_equal": true,
+      "outcome": {
+        "kind": "return",
+        "type": "NoneType",
+        "value": null
+      },
+      "output_bytes": 305515,
+      "output_sha256": "f485985feea60d5accb3f0f86c0d81b2934af9ba7854fee4eaf7fa567f2cd98d"
+    }
+  },
+  "export-deny-fixed": {
+    "candidate": {
+      "albums": [
+        1
+      ],
+      "arm": "candidate",
+      "calls": 1,
+      "denials": 1,
+      "full_state_equal": true,
+      "outcome": {
+        "chain": [
+          {
+            "message": "access to items.acoustid_fingerprint is prohibited",
+            "sqlite_code": 23,
+            "type": "DatabaseError"
+          }
+        ],
+        "kind": "exception",
+        "message": "access to items.acoustid_fingerprint is prohibited",
+        "type": "DatabaseError"
+      },
+      "output_bytes": 0,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "original": {
+      "albums": [
+        1
+      ],
+      "arm": "original",
+      "calls": 1,
+      "denials": 1,
+      "full_state_equal": true,
+      "outcome": {
+        "chain": [
+          {
+            "message": "access to items.acoustid_fingerprint is prohibited",
+            "sqlite_code": 23,
+            "type": "DatabaseError"
+          }
+        ],
+        "kind": "exception",
+        "message": "access to items.acoustid_fingerprint is prohibited",
+        "type": "DatabaseError"
+      },
+      "output_bytes": 0,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "export-deny-flex": {
+    "candidate": {
+      "albums": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "arm": "candidate",
+      "calls": 90,
+      "denials": 0,
+      "full_state_equal": true,
+      "outcome": {
+        "kind": "return",
+        "type": "NoneType",
+        "value": null
+      },
+      "output_bytes": 305515,
+      "output_sha256": "f485985feea60d5accb3f0f86c0d81b2934af9ba7854fee4eaf7fa567f2cd98d"
+    },
+    "original": {
+      "albums": [
+        1
+      ],
+      "arm": "original",
+      "calls": 1,
+      "denials": 1,
+      "full_state_equal": true,
+      "outcome": {
+        "chain": [
+          {
+            "message": "access to item_attributes.id is prohibited",
+            "sqlite_code": 23,
+            "type": "DatabaseError"
+          }
+        ],
+        "kind": "exception",
+        "message": "access to item_attributes.id is prohibited",
+        "type": "DatabaseError"
+      },
+      "output_bytes": 0,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "getter-allow": {
+    "candidate": {
+      "albums": [
+        1
+      ],
+      "arm": "candidate",
+      "calls": 1,
+      "denials": 0,
+      "full_state_equal": true,
+      "outcome": {
+        "kind": "return",
+        "type": "int",
+        "value": 17
+      },
+      "output_bytes": null,
+      "output_sha256": null
+    },
+    "original": {
+      "albums": [
+        1
+      ],
+      "arm": "original",
+      "calls": 1,
+      "denials": 0,
+      "full_state_equal": true,
+      "outcome": {
+        "kind": "return",
+        "type": "int",
+        "value": 17
+      },
+      "output_bytes": null,
+      "output_sha256": null
+    }
+  },
+  "getter-deny-fixed": {
+    "candidate": {
+      "albums": [
+        1
+      ],
+      "arm": "candidate",
+      "calls": 1,
+      "denials": 1,
+      "full_state_equal": true,
+      "outcome": {
+        "chain": [
+          {
+            "message": "access to items.acoustid_fingerprint is prohibited",
+            "sqlite_code": 23,
+            "type": "DatabaseError"
+          }
+        ],
+        "kind": "exception",
+        "message": "access to items.acoustid_fingerprint is prohibited",
+        "type": "DatabaseError"
+      },
+      "output_bytes": null,
+      "output_sha256": null
+    },
+    "original": {
+      "albums": [
+        1
+      ],
+      "arm": "original",
+      "calls": 1,
+      "denials": 1,
+      "full_state_equal": true,
+      "outcome": {
+        "chain": [
+          {
+            "message": "access to items.acoustid_fingerprint is prohibited",
+            "sqlite_code": 23,
+            "type": "DatabaseError"
+          }
+        ],
+        "kind": "exception",
+        "message": "access to items.acoustid_fingerprint is prohibited",
+        "type": "DatabaseError"
+      },
+      "output_bytes": null,
+      "output_sha256": null
+    }
+  },
+  "getter-deny-flex": {
+    "candidate": {
+      "albums": [
+        1
+      ],
+      "arm": "candidate",
+      "calls": 1,
+      "denials": 0,
+      "full_state_equal": true,
+      "outcome": {
+        "kind": "return",
+        "type": "int",
+        "value": 17
+      },
+      "output_bytes": null,
+      "output_sha256": null
+    },
+    "original": {
+      "albums": [
+        1
+      ],
+      "arm": "original",
+      "calls": 1,
+      "denials": 1,
+      "full_state_equal": true,
+      "outcome": {
+        "chain": [
+          {
+            "message": "access to item_attributes.id is prohibited",
+            "sqlite_code": 23,
+            "type": "DatabaseError"
+          }
+        ],
+        "kind": "exception",
+        "message": "access to item_attributes.id is prohibited",
+        "type": "DatabaseError"
+      },
+      "output_bytes": null,
+      "output_sha256": null
+    }
+  }
+}

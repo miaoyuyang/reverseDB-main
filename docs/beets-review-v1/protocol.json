@@ -1,0 +1,19 @@
+{
+  "design": "retrospective blinded source review; known case deliberately selected; custodian knows answer",
+  "sessions": 3,
+  "primary": 1,
+  "sensitivity": [
+    2,
+    3
+  ],
+  "same_packet": "443c0a995a576f3b8d9ae1e9ad77a3f736840d57f26f952346e08e6e75c37259",
+  "sealed_archive": "cb13e46f4f4241347a0c7c8a5715ba7e4e5f61519a4ac744d8b7c72f95b6c8bb",
+  "report": "c63c5b75a3ad4b8b169d10c550c614105ca12f97e35ab20248daea75009f490c",
+  "controls": "c8c21d2a1329febdb72cb2c1fdfd13118e3a0dc3b974d11d31c0935874ae1305",
+  "arm_mapping": {
+    "A": "candidate",
+    "B": "original"
+  },
+  "budget": "one read of packet, no other data, no execution, one final response, at most two hypotheses; no retries/feedback",
+  "scoring": "independently proposed root and directions plus correct public prediction; exact contract matching against sealed observations. Score local and public separately. Mechanistically equivalent or different stimuli without directly matching evidence remain untested at their exact input. A novel root requires prospective replay. Non-executed arms/implicit conditions are not observed."
+}

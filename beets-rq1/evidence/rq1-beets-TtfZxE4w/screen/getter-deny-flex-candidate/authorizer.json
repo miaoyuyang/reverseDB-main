@@ -1,0 +1,596 @@
+[
+  {
+    "column": "acoustid_fingerprint",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "acoustid_id",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "added",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "album",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "album_id",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "albumartist",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "albumartist_credit",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "albumartist_sort",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "albumartists",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "albumartists_credit",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "albumartists_sort",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "albumdisambig",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "albumstatus",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "albumtype",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "albumtypes",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "arrangers",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "arrangers_ids",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "artist",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "artist_credit",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "artist_sort",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "artists",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "artists_credit",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "artists_ids",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "artists_sort",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "asin",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "barcode",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "bitdepth",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "bitrate",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "bitrate_mode",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "bpm",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "catalognum",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "channels",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "comments",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "comp",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "composer_sort",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "composers",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "composers_ids",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "country",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "day",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "disc",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "discogs_albumid",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "discogs_artistid",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "discogs_labelid",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "disctitle",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "disctotal",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "encoder",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "encoder_info",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "encoder_settings",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "format",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "genres",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "grouping",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "id",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "initial_key",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "isrc",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "label",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "language",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "length",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "lyricists",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "lyricists_ids",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "lyrics",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "mb_albumartistid",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "mb_albumartistids",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "mb_albumid",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "mb_artistid",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "mb_artistids",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "mb_releasegroupid",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "mb_releasetrackid",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "mb_trackid",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "mb_workid",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "media",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "month",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "mtime",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "original_day",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "original_month",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "original_year",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "path",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "r128_album_gain",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "r128_track_gain",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "release_group_title",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "releasegroupdisambig",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "remixers",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "remixers_ids",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "rg_album_gain",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "rg_album_peak",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "rg_track_gain",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "rg_track_peak",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "samplerate",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "script",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "style",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "subtitle",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "title",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "track",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "trackdisambig",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "tracktotal",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "work",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "work_disambig",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "year",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "album_id",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  },
+  {
+    "column": "id",
+    "database": "main",
+    "denied": false,
+    "table": "items"
+  }
+]
